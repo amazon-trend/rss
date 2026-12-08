@@ -5,7 +5,7 @@ const axios = require('axios');
 // ===== الإعدادات =====
 const SOURCES_FILE = 'feed.json';      // ملف المصادر
 const OUTPUT_FILE = 'articles.json';   // ملف المنشورات
-const DELAY_MS = 7000;                 // انتظار 7 ثوانٍ بين كل مصدر (Reddit يسمح بحوالي 10 طلبات في الدقيقة)
+const DELAY_MS = 1500;                 // انتظار 7 ثوانٍ بين كل مصدر (Reddit يسمح بحوالي 10 طلبات في الدقيقة)
 const MAX_RETRIES = 3;                 // عدد إعادة المحاولة عند الرفض
 const MAX_ARTICLES = 1500;             // أقصى عدد منشورات يتم حفظه
 const MAX_AGE_DAYS = 7;                // حذف المنشورات الأقدم من 7 أيام
