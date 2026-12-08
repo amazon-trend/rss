@@ -5,18 +5,21 @@ on:
     - cron: '0 * * * *' # يتم التحديث تلقائياً كل ساعة
   workflow_dispatch: # يتيح لك إمكانية التشغيل اليدوي من تبويب Actions
 
+permissions:
+  contents: write
+
 jobs:
   build:
     runs-on: ubuntu-latest
 
     steps:
       - name: Checkout Repository
-        uses: actions/checkout@v3
+        uses: actions/checkout@v4
 
       - name: Setup Node.js
-        uses: actions/setup-node@v3
+        uses: actions/setup-node@v4
         with:
-          node-version: '18'
+          node-version: '20'
 
       - name: Install Dependencies
         run: npm install rss-parser axios
@@ -28,5 +31,5 @@ jobs:
         run: |
           git config --local user.email "github-actions[bot]@users.noreply.github.com"
           git config --local user.name "github-actions[bot]"
-          git add articles.json
-          git diff --quiet && git diff --staged --quiet || (git commit -m "Update articles.json [skip ci]" && git push)
+          git add feed.json articles.json
+          git diff --staged --quiet || (git commit -m "Update feeds" && git push)
