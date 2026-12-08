@@ -2,133 +2,149 @@ const fs = require('fs');
 const Parser = require('rss-parser');
 const axios = require('axios');
 
+// ===== الإعدادات =====
+const SOURCES_FILE = 'feed.json';      // ملف المصادر
+const OUTPUT_FILE = 'articles.json';   // ملف المنشورات
+const DELAY_MS = 7000;                 // انتظار 7 ثوانٍ بين كل مصدر (Reddit يسمح بحوالي 10 طلبات في الدقيقة)
+const MAX_RETRIES = 3;                 // عدد إعادة المحاولة عند الرفض
+const MAX_ARTICLES = 1500;             // أقصى عدد منشورات يتم حفظه
+const MAX_AGE_DAYS = 7;                // حذف المنشورات الأقدم من 7 أيام
+
+// Reddit يفضّل User-Agent واضحاً وفريداً بدلاً من انتحال متصفح
+const USER_AGENT = 'github-actions:amazon-trend-rss:v2.0 (by /u/strictdog2350)';
+
 const parser = new Parser({
-  headers: {
-    'User-Agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36',
-    'Accept': 'application/rss+xml, application/xml, text/xml, application/atom+xml, */*'
-  },
   timeout: 15000,
-  customFields: {
-    item: ['media:content', 'media:thumbnail']
-  }
+  customFields: { item: ['media:content', 'media:thumbnail'] }
 });
 
-// دالة جلب أكثر استقراراً وبدون بروكسي خارجي قديم
+const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
+
 async function fetchFeedContent(url) {
   let targetUrl = url.trim();
-
-  // معالجة روابط Reddit
   if (targetUrl.includes('reddit.com')) {
     targetUrl = targetUrl.replace(/\/$/, '');
-    if (!targetUrl.endsWith('.rss')) {
-      targetUrl += '/.rss';
-    }
+    if (!targetUrl.endsWith('.rss')) targetUrl += '/.rss';
   }
 
+  for (let attempt = 1; attempt <= MAX_RETRIES; attempt++) {
+    try {
+      const response = await axios.get(targetUrl, {
+        headers: {
+          'User-Agent': USER_AGENT,
+          'Accept': 'application/rss+xml, application/atom+xml, application/xml, text/xml, */*'
+        },
+        timeout: 15000,
+        responseType: 'text'
+      });
+      return response.data;
+    } catch (e) {
+      const status = e.response && e.response.status;
+      if (status === 429 && attempt < MAX_RETRIES) {
+        // احترام مدة الانتظار التي يطلبها Reddit إن وُجدت
+        const retryAfter = parseInt(e.response.headers['retry-after'], 10);
+        const wait = (retryAfter > 0 ? retryAfter * 1000 : 30000 * attempt);
+        console.warn(`⏳ 429 من ${targetUrl} — انتظار ${Math.round(wait / 1000)} ثانية ثم إعادة المحاولة (${attempt}/${MAX_RETRIES})`);
+        await sleep(wait);
+        continue;
+      }
+      console.warn(`⚠️ فشل جلب (${targetUrl}): ${e.message}`);
+      return null;
+    }
+  }
+  return null;
+}
+
+function loadJson(file, fallback) {
   try {
-    const response = await axios.get(targetUrl, {
-      headers: {
-        'User-Agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36',
-        'Accept': 'text/html,application/xhtml+xml,application/xml;q=0.9,image/webp,*/*;q=0.8'
-      },
-      timeout: 12000
-    });
-    return response.data;
-  } catch (e) {
-    console.warn(`⚠️ فشل جلب الرابط المباشر (${targetUrl}): ${e.message}`);
-    return null;
+    return JSON.parse(fs.readFileSync(file, 'utf8'));
+  } catch {
+    return fallback;
   }
 }
 
 async function run() {
-  try {
-    if (!fs.existsSync('feed.json')) {
-      console.error('❌ خطأ: ملف feed.json غير موجود في المجلد الحالي!');
-      return;
-    }
+  const sources = loadJson(SOURCES_FILE, null);
+  if (!Array.isArray(sources)) {
+    console.error(`❌ ملف ${SOURCES_FILE} غير موجود أو تنسيقه غير صحيح.`);
+    process.exit(1);
+  }
 
-    let sources = [];
+  // تحميل المنشورات القديمة حتى لا تضيع إذا فشلت بعض المصادر
+  const oldArticles = loadJson(OUTPUT_FILE, []);
+  const articlesMap = new Map();
+  if (Array.isArray(oldArticles)) {
+    for (const a of oldArticles) if (a && a.id && a.title) articlesMap.set(a.id, a);
+  }
+
+  // إزالة المصادر المكررة
+  const seen = new Set();
+  const uniqueSources = sources.filter((s) => {
+    if (!s.url || seen.has(s.url)) return false;
+    seen.add(s.url);
+    return true;
+  });
+
+  console.log(`🚀 بدء الجلب من ${uniqueSources.length} مصدر (انتظار ${DELAY_MS / 1000} ثوانٍ بين كل مصدر)...`);
+  let ok = 0, failed = 0, newCount = 0;
+
+  for (let i = 0; i < uniqueSources.length; i++) {
+    const source = uniqueSources[i];
+    if (i > 0) await sleep(DELAY_MS);
+
+    const xml = await fetchFeedContent(source.url);
+    if (!xml) { failed++; continue; }
+
     try {
-      const rawFeeds = fs.readFileSync('feed.json', 'utf8');
-      sources = JSON.parse(rawFeeds);
-    } catch (parseError) {
-      console.error('❌ خطأ في تنسيق ملف feed.json! تأكد من صحة اكواد JSON داخل الملف.');
-      return;
-    }
+      const feed = await parser.parseString(xml);
+      const items = (feed.items || []).map((item) => ({
+        id: item.guid || item.id || item.link || item.title,
+        title: item.title || '',
+        link: item.link || '',
+        pubDate: item.isoDate || item.pubDate || new Date().toISOString(),
+        description: (item.contentSnippet || '').slice(0, 500),
+        sourceName: source.name,
+        category: source.category || 'عام',
+        media: { image: extractImage(item), video: null }
+      })).filter((a) => a.title && a.link);
 
-    let allArticles = [];
-    console.log(`🚀 بدء جلب الأخبار من إجمالي (${sources.length}) مصدر...`);
-
-    for (const source of sources) {
-      if (!source.url) {
-        console.warn(`⚠️ تم تخطي عنصر بدون رابط url: ${source.name || 'بدون اسم'}`);
-        continue;
+      for (const a of items) {
+        if (!articlesMap.has(a.id)) newCount++;
+        articlesMap.set(a.id, a);
       }
-
-      try {
-        const xmlData = await fetchFeedContent(source.url);
-        
-        if (!xmlData) {
-          console.warn(`❌ تعذر استلام بيانات من: ${source.name}`);
-          continue;
-        }
-
-        const feed = await parser.parseStringPromise(xmlData);
-        
-        if (feed && feed.items && feed.items.length > 0) {
-          const items = feed.items.map(item => ({
-            id: item.guid || item.link || item.title,
-            title: item.title || '',
-            link: item.link || '',
-            pubDate: item.pubDate || item.isoDate || new Date().toISOString(),
-            description: item.contentSnippet || item.content || item.summary || '',
-            sourceName: source.name,
-            media: {
-              image: extractImage(item),
-              video: null
-            }
-          }));
-
-          allArticles.push(...items);
-          console.log(`✓ [نجاح] تم جلب ${items.length} مقال من: ${source.name}`);
-        } else {
-          console.warn(`⚠️ المصدر لا يحتوي على أي مقالات حالياً: ${source.name}`);
-        }
-      } catch (err) {
-        console.error(`✗ خطأ أثناء تحليل RSS لـ (${source.name}):`, err.message);
-      }
+      ok++;
+      console.log(`✓ [${i + 1}/${uniqueSources.length}] ${items.length} منشور من: ${source.name}`);
+    } catch (err) {
+      failed++;
+      console.error(`✗ خطأ في تحليل (${source.name}): ${err.message}`);
     }
+  }
 
-    // ترتيب المقالات
-    allArticles.sort((a, b) => new Date(b.pubDate) - new Date(a.pubDate));
+  // حذف القديم، ترتيب، وتحديد العدد
+  const cutoff = Date.now() - MAX_AGE_DAYS * 24 * 60 * 60 * 1000;
+  const all = [...articlesMap.values()]
+    .filter((a) => new Date(a.pubDate).getTime() >= cutoff)
+    .sort((a, b) => new Date(b.pubDate) - new Date(a.pubDate))
+    .slice(0, MAX_ARTICLES);
 
-    if (allArticles.length > 0) {
-      fs.writeFileSync('articles.json', JSON.stringify(allArticles, null, 2), 'utf8');
-      console.log(`\n✅ تم الحفظ بنجاح! إجمالي المقالات المحدثة في articles.json: ${allArticles.length}`);
-    } else {
-      console.error('\n❌ لم يتم الوصول لأي مقال من جميع المصادر المذكورة.');
-    }
+  console.log(`\n📊 نجح: ${ok} | فشل: ${failed} | منشورات جديدة: ${newCount} | الإجمالي: ${all.length}`);
 
-  } catch (error) {
-    console.error('خطأ عام في السكربت:', error);
+  if (all.length > 0) {
+    fs.writeFileSync(OUTPUT_FILE, JSON.stringify(all, null, 2), 'utf8');
+    console.log(`✅ تم الحفظ في ${OUTPUT_FILE}`);
+  } else {
+    console.error('❌ لم يتم جلب أي منشور، لم يتم تعديل الملف.');
   }
 }
 
 function extractImage(item) {
-  if (item['media:content'] && item['media:content'].$ && item['media:content'].$.url) {
-    return item['media:content'].$.url;
-  }
-  if (item['media:thumbnail'] && item['media:thumbnail'].$ && item['media:thumbnail'].$.url) {
-    return item['media:thumbnail'].$.url;
-  }
-  if (item.media && item.media['$'] && item.media['$'].url) {
-    return item.media['$'].url;
-  }
-  const htmlContent = item.content || item['content:encoded'] || item.summary || '';
-  const imgMatch = htmlContent.match(/<img[^>]+src=["']([^"']+)["']/i);
-  if (imgMatch && !imgMatch[1].includes('preview.redd.it/award_images')) {
-    return imgMatch[1];
-  }
+  const mc = item['media:content'];
+  if (mc && mc.$ && mc.$.url) return mc.$.url;
+  const mt = item['media:thumbnail'];
+  if (mt && mt.$ && mt.$.url) return mt.$.url;
+  const html = item.content || item['content:encoded'] || item.summary || '';
+  const m = html.match(/<img[^>]+src=["']([^"']+)["']/i);
+  if (m && !m[1].includes('award_images')) return m[1].replace(/&amp;/g, '&');
   return null;
 }
 
