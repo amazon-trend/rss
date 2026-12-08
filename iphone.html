@@ -52,6 +52,7 @@
                 <button onclick="toggleSidebar()" class="text-gray-300 text-lg p-1.5 hover:bg-gray-800 rounded-lg active:scale-95 transition">
                     <i class="fa-solid fa-bars"></i>
                 </button>
+                <!-- التعديل: عند الضغط ينتقل لأعلى الصفحة -->
                 <div onclick="window.scrollTo({ top: 0, behavior: 'smooth' });" class="flex items-center gap-2 cursor-pointer active:opacity-80 transition">
                     <div class="bg-[#FF4500] text-white p-1.5 rounded-lg">
                         <i class="fa-brands fa-reddit-alien text-lg"></i>
@@ -90,7 +91,7 @@
     <main class="px-3 py-4 flex-grow w-full max-w-md mx-auto">
         <div class="flex justify-between items-center mb-4 pb-2 border-b border-gray-800">
             <h2 id="current-feed-title" class="text-xs font-bold text-gray-200 truncate flex items-center gap-1.5">
-                <i class="fa-solid fa-newspaper text-[#FF4500]"></i> التحديثات الأخيرة
+                <i class="fa-solid fa-newspaper text-[#FF4500]"></i> التحديثات خلال 48 ساعة الأخيرة
             </h2>
         </div>
         
@@ -132,6 +133,7 @@
     </nav>
 
     <script>
+        const WORKER_PROXY = 'https://rss-proxy.red-108.workers.dev/?url=';
         const translationCache = new Map();
 
         let sources = [];
@@ -206,7 +208,7 @@
             return [];
         }
 
-        async function fetchWithTimeout(url, options = {}, timeout = 6000) {
+        async function fetchWithTimeout(url, options = {}, timeout = 3500) {
             const controller = new AbortController();
             const id = setTimeout(() => controller.abort(), timeout);
             try {
@@ -221,44 +223,24 @@
 
         async function fetchArticlesFromUrl(url, sourceName) {
             try {
-                const rss2jsonUrl = `https://api.rss2json.com/v1/api.json?rss_url=${encodeURIComponent(url)}`;
-                const res = await fetchWithTimeout(rss2jsonUrl);
+                const res = await fetchWithTimeout(WORKER_PROXY + encodeURIComponent(url));
                 if (res && res.ok) {
-                    const data = await res.json();
-                    if (data.status === 'ok' && data.items && data.items.length > 0) {
-                        return data.items.map((item, idx) => {
-                            const articleId = item.link || item.guid || (item.title + idx);
-                            return {
-                                id: articleId,
-                                title: item.title,
-                                link: item.link,
-                                pubDate: item.pubDate || new Date().toISOString(),
-                                description: item.description || '',
-                                sourceName: sourceName,
-                                media: { image: item.thumbnail || extractImageFromHTML(item.description) }
-                            };
-                        });
-                    }
+                    const text = await res.text();
+                    const parsed = parseXMLFeed(text, sourceName);
+                    if (parsed.length > 0) return parsed;
                 }
             } catch (e) {}
 
             try {
-                const fallbackUrl = `https://api.allorigins.win/raw?url=${encodeURIComponent(url)}`;
-                const res = await fetchWithTimeout(fallbackUrl);
+                const res = await fetchWithTimeout(`https://api.allorigins.win/raw?url=${encodeURIComponent(url)}`);
                 if (res && res.ok) {
                     const text = await res.text();
-                    return parseXMLFeed(text, sourceName);
+                    const parsed = parseXMLFeed(text, sourceName);
+                    if (parsed.length > 0) return parsed;
                 }
             } catch (e) {}
 
             return [];
-        }
-
-        function extractImageFromHTML(html) {
-            if (!html) return null;
-            const doc = new DOMParser().parseFromString(html, 'text/html');
-            const img = doc.querySelector('img');
-            return img ? img.src : null;
         }
 
         function parseXMLFeed(xmlText, sourceName) {
@@ -266,36 +248,47 @@
             const xmlDoc = parser.parseFromString(xmlText, "text/xml");
             const items = xmlDoc.querySelectorAll("item, entry");
             const articles = [];
+            const now = new Date();
 
-            items.forEach((item, index) => {
-                const titleEl = item.querySelector("title");
-                const title = titleEl ? titleEl.textContent.trim() : "";
+            items.forEach(item => {
+                const title = item.querySelector("title") ? item.querySelector("title").textContent : "";
                 
                 let link = "";
                 const linkEl = item.querySelector("link");
                 if (linkEl) {
-                    link = linkEl.getAttribute("href") || linkEl.textContent.trim() || "";
+                    link = linkEl.getAttribute("href") || linkEl.textContent || "";
                 }
 
                 let pubDateStr = "";
                 const pubDateEl = item.querySelector("pubDate, published, updated");
-                if (pubDateEl) pubDateStr = pubDateEl.textContent.trim();
+                if (pubDateEl) pubDateStr = pubDateEl.textContent;
 
                 let description = "";
                 const descEl = item.querySelector("description, content, summary");
-                if (descEl) description = descEl.textContent.trim();
+                if (descEl) description = descEl.textContent;
 
-                const articleId = link || (title ? title + index : Math.random().toString());
+                const pubDate = new Date(pubDateStr);
+                const diffHours = (now - pubDate) / (1000 * 60 * 60);
 
-                if (title) {
+                if (isNaN(diffHours) || diffHours <= 48) {
+                    const rawItem = {
+                        guid: link || title,
+                        title: title,
+                        link: link,
+                        pubDate: pubDateStr,
+                        description: description,
+                        thumbnail: item.querySelector("thumbnail")?.getAttribute("url") || null,
+                        content: description
+                    };
+
                     articles.push({
-                        id: articleId,
+                        id: link || title,
                         title: title,
                         link: link,
                         pubDate: pubDateStr || new Date().toISOString(),
                         description: description,
                         sourceName: sourceName,
-                        media: { image: extractImageFromHTML(description) }
+                        media: extractMedia(rawItem)
                     });
                 }
             });
@@ -303,12 +296,24 @@
             return articles;
         }
 
+        function extractMedia(item) {
+            let media = { image: null, video: null };
+            const htmlString = (item.content || item.description || '');
+            const doc = new DOMParser().parseFromString(htmlString, 'text/html');
+            const img = doc.querySelector('img');
+            if (img && img.src && !img.src.includes('preview.redd.it/award_images')) {
+                media.image = img.src;
+            }
+            if (!media.image && item.thumbnail) media.image = item.thumbnail;
+            return media;
+        }
+
         function timeAgo(dateString) {
             const date = new Date(dateString);
             const now = new Date();
             const seconds = Math.floor((now - date) / 1000);
 
-            if (isNaN(seconds)) return 'الآن';
+            if (isNaN(seconds)) return 'تاريخ غير معروف';
 
             let interval = Math.floor(seconds / 3600);
             if (interval >= 1) return `منذ ${interval} س`;
@@ -321,7 +326,7 @@
             const container = document.getElementById('sources-container');
             container.innerHTML = '';
             if (!sources || sources.length === 0) {
-                container.innerHTML = `<div class="text-center py-4 text-xs text-red-400">لم يتم العثور على مصادر داخل feed.json</div>`;
+                container.innerHTML = `<div class="text-center py-4 text-xs text-red-400">لا توجد مصادر</div>`;
                 return;
             }
 
@@ -386,7 +391,7 @@
         }
 
         async function loadAllSources() {
-            document.getElementById('current-feed-title').innerText = 'التحديثات الأخيرة';
+            document.getElementById('current-feed-title').innerText = 'التحديثات خلال 48 ساعة الأخيرة';
             const container = document.getElementById('articles-container');
             container.innerHTML = `<div class="text-center py-12 text-gray-400"><i class="fa-solid fa-spinner fa-spin text-2xl mb-2 text-[#FF4500]"></i><p class="text-xs">جاري جلب الخلاصات بسرعة...</p></div>`;
 
@@ -508,17 +513,9 @@
                 const titleId = `title-${index}`;
                 const descId = `desc-${index}`;
 
-                // التبديل بين الخلفية السوداء والبيضاء
-                const isWhite = index % 2 === 1;
-                const bgClasses = isWhite ? "bg-white text-gray-900 border-gray-300" : "bg-black text-gray-100 border-gray-800";
-                const titleColor = isWhite ? "text-gray-900" : "text-gray-100";
-                const descColor = isWhite ? "text-gray-700" : "text-gray-300";
-                const clockColor = isWhite ? "text-gray-500" : "text-gray-400";
-                const borderDivider = isWhite ? "border-gray-200" : "border-gray-800/80";
-
                 const card = document.createElement('article');
                 card.setAttribute('data-id', item.id);
-                card.className = `w-full ${bgClasses} border p-4 rounded-xl flex flex-col justify-between relative shadow-sm`;
+                card.className = "w-full bg-gray-900 border border-gray-800 p-4 rounded-xl flex flex-col justify-between relative shadow-sm";
 
                 card.innerHTML = `
                     <div>
@@ -528,21 +525,21 @@
                             </span>
                             
                             <div class="flex items-center gap-3">
-                                <span class="text-[10px] ${clockColor}">
+                                <span class="text-[10px] text-gray-400">
                                     <i class="fa-regular fa-clock"></i> ${agoText}
                                 </span>
                                 <button onclick="toggleFavoriteArticle('${item.id.replace(/'/g, "\\'")}', event)" class="text-lg p-1 text-amber-400 active:scale-125 transition">
-                                    <i class="${isFav ? 'fa-solid fa-star' : 'fa-regular fa-star text-gray-400'}"></i>
+                                    <i class="${isFav ? 'fa-solid fa-star' : 'fa-regular fa-star text-gray-500'}"></i>
                                 </button>
                             </div>
                         </div>
 
-                        <h3 id="${titleId}" class="font-bold text-sm leading-snug mb-1.5 ${titleColor}">${item.title}</h3>
+                        <h3 id="${titleId}" class="font-bold text-sm leading-snug mb-1.5 text-gray-100">${item.title}</h3>
                         ${mediaHTML}
-                        <p id="${descId}" class="${descColor} text-xs line-clamp-3 mb-3 leading-relaxed">${cleanDesc}</p>
+                        <p id="${descId}" class="text-gray-300 text-xs line-clamp-3 mb-3 leading-relaxed">${cleanDesc}</p>
                     </div>
 
-                    <div class="flex items-center justify-between pt-2 border-t ${borderDivider} mt-1">
+                    <div class="flex items-center justify-between pt-2 border-t border-gray-800/80 mt-1">
                         <a href="${item.link}" target="_blank" class="bg-[#FF4500] text-white px-3 py-1.5 rounded-lg text-[11px] font-semibold flex items-center gap-1.5 transition">
                             زيارة المصدر <i class="fa-solid fa-arrow-up-right-from-square text-[9px]"></i>
                         </a>
