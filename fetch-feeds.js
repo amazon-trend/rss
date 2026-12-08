@@ -3,9 +3,9 @@ const Parser = require('rss-parser');
 const axios = require('axios');
 
 // ===== الإعدادات =====
-const SOURCES_FILE = 'feed.json';      // ملف المصادر
+const SOURCES_FILE = 'sources.json';   // ملف المصادر
 const OUTPUT_FILE = 'articles.json';   // ملف المنشورات
-const DELAY_MS = 1500;                 // انتظار 7 ثوانٍ بين كل مصدر (Reddit يسمح بحوالي 10 طلبات في الدقيقة)
+const DELAY_MS = 1500;                 // انتظار ثانية ونصف بين كل مصدر
 const MAX_RETRIES = 3;                 // عدد إعادة المحاولة عند الرفض
 const MAX_ARTICLES = 1500;             // أقصى عدد منشورات يتم حفظه
 const MAX_AGE_DAYS = 7;                // حذف المنشورات الأقدم من 7 أيام
@@ -131,7 +131,8 @@ async function run() {
 
   if (all.length > 0) {
     fs.writeFileSync(OUTPUT_FILE, JSON.stringify(all, null, 2), 'utf8');
-    console.log(`✅ تم الحفظ في ${OUTPUT_FILE}`);
+    fs.writeFileSync('feed.json', JSON.stringify(all, null, 2), 'utf8'); // الصفحة تعرض المنشورات من feed.json
+    console.log(`✅ تم الحفظ في ${OUTPUT_FILE} و feed.json`);
   } else {
     console.error('❌ لم يتم جلب أي منشور، لم يتم تعديل الملف.');
   }

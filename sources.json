@@ -1,552 +1,115 @@
 [
-  {
-    "name": "PoursTea",
-    "url": "https://www.reddit.com/r/PoursTea/.rss",
-    "category": "عام"
-  },
-  {
-    "name": "مجتمعي",
-    "url": "https://www.reddit.com/user/strictdog2350/m/mjtmy/.rss",
-    "category": "عام"
-  },
-  {
-    "name": "Reddit | Cruise",
-    "url": "https://www.reddit.com/r/Cruise/.rss",
-    "category": "سفر"
-  },
-  {
-    "name": "EconomyCharts",
-    "url": "https://www.reddit.com/r/EconomyCharts/.rss",
-    "category": "الاقتصاد"
-  },
-  {
-    "name": "The Dismal Science",
-    "url": "https://www.reddit.com/r/Economics/.rss",
-    "category": "الاقتصاد"
-  },
-  {
-    "name": "EU_Economics",
-    "url": "https://www.reddit.com/r/EU_Economics/.rss",
-    "category": "الاقتصاد"
-  },
-  {
-    "name": "Oil, gas, and other products",
-    "url": "https://www.reddit.com/r/oil/.rss",
-    "category": "الاقتصاد"
-  },
-  {
-    "name": "OilPrices",
-    "url": "https://www.reddit.com/r/OilPrices/.rss",
-    "category": "الاقتصاد"
-  },
-  {
-    "name": "NoFilterFinance",
-    "url": "https://www.reddit.com/r/NoFilterFinance/.rss",
-    "category": "الاقتصاد"
-  },
-  {
-    "name": "Economic Inflation",
-    "url": "https://www.reddit.com/r/inflation/.rss",
-    "category": "الاقتصاد"
-  },
-  {
-    "name": "Economy",
-    "url": "https://www.reddit.com/r/economy/.rss",
-    "category": "الاقتصاد"
-  },
-  {
-    "name": "bondmarket",
-    "url": "https://www.reddit.com/r/bondmarket/.rss",
-    "category": "الاقتصاد"
-  },
-  {
-    "name": "BoredPandaHQ",
-    "url": "https://www.reddit.com/r/BoredPandaHQ/.rss",
-    "category": "الاقتصاد"
-  },
-  {
-    "name": "business",
-    "url": "https://www.reddit.com/r/business/.rss",
-    "category": "الاقتصاد"
-  },
-  {
-    "name": "BusinessTodayNews",
-    "url": "https://www.reddit.com/r/BusinessTodayNews/.rss",
-    "category": "الاقتصاد"
-  },
-  {
-    "name": "Stock Options",
-    "url": "https://www.reddit.com/r/Optionmillionaires/.rss",
-    "category": "الاسهم"
-  },
-  {
-    "name": "Penny Stocks",
-    "url": "https://www.reddit.com/r/Pennystock/.rss",
-    "category": "الاسهم"
-  },
-  {
-    "name": "Market_Forecasts",
-    "url": "https://www.reddit.com/r/Market_Forecasts/new/.rss",
-    "category": "الاسهم"
-  },
-  {
-    "name": "PennyStocks on Watch",
-    "url": "https://www.reddit.com/r/PennyStocksWatch/.rss",
-    "category": "الاسهم"
-  },
-  {
-    "name": "pennystocks",
-    "url": "https://www.reddit.com/r/pennystocks/.rss",
-    "category": "الاسهم"
-  },
-  {
-    "name": "Penny_Stocks",
-    "url": "https://www.reddit.com/r/Penny_Stocks/.rss",
-    "category": "الاسهم"
-  },
-  {
-    "name": "MBOT_Stock",
-    "url": "https://www.reddit.com/r/MBOT_Stock/new/.rss",
-    "category": "الاسهم"
-  },
-  {
-    "name": "MarketPulseReport",
-    "url": "https://www.reddit.com/r/MarketPulseReport/new/.rss",
-    "category": "الاسهم"
-  },
-  {
-    "name": "Junior_Stocks",
-    "url": "https://www.reddit.com/r/Junior_Stocks/new/.rss",
-    "category": "الاسهم"
-  },
-  {
-    "name": "Options",
-    "url": "https://www.reddit.com/r/options/.rss",
-    "category": "الاسهم"
-  },
-  {
-    "name": "NextMoveStocks",
-    "url": "https://www.reddit.com/r/NextMoveStocks/.rss",
-    "category": "الاسهم"
-  },
-  {
-    "name": "FFIEMeltdown",
-    "url": "https://www.reddit.com/r/FFIEMeltdown/.rss",
-    "category": "الاسهم"
-  },
-  {
-    "name": "hot_stocks",
-    "url": "https://www.reddit.com/r/hot_stocks/new/.rss",
-    "category": "الاسهم"
-  },
-  {
-    "name": "FFIE",
-    "url": "https://www.reddit.com/r/FFIE/.rss",
-    "category": "الاسهم"
-  },
-  {
-    "name": "epiphanystonk",
-    "url": "https://www.reddit.com/r/epiphanystonk/.rss",
-    "category": "الاسهم"
-  },
-  {
-    "name": "Stock Dividends",
-    "url": "https://www.reddit.com/r/dividends/.rss",
-    "category": "الاسهم"
-  },
-  {
-    "name": "investing",
-    "url": "https://www.reddit.com/r/investing/.rss",
-    "category": "الاسهم"
-  },
-  {
-    "name": "InterstellarKinetics",
-    "url": "https://www.reddit.com/r/InterstellarKinetics/new/.rss",
-    "category": "الاسهم"
-  },
-  {
-    "name": "ADTX",
-    "url": "https://www.reddit.com/r/ADTX/.rss",
-    "category": "الاسهم"
-  },
-  {
-    "name": "energyStocks",
-    "url": "https://www.reddit.com/r/energyStocks/.rss",
-    "category": "الاسهم"
-  },
-  {
-    "name": "GrowthStocks",
-    "url": "https://www.reddit.com/r/GrowthStocks/.rss",
-    "category": "الاسهم"
-  },
-  {
-    "name": "Water Stocks",
-    "url": "https://www.reddit.com/r/WaterStocks/.rss",
-    "category": "الاسهم"
-  },
-  {
-    "name": "BeginnerInvesting",
-    "url": "https://www.reddit.com/r/BeginnerInvesting/.rss",
-    "category": "الاسهم"
-  },
-  {
-    "name": "AMD Subreddit",
-    "url": "https://www.reddit.com/r/Amd/.rss",
-    "category": "الاسهم"
-  },
-  {
-    "name": "amcstock",
-    "url": "https://www.reddit.com/r/amcstock/.rss",
-    "category": "الاسهم"
-  },
-  {
-    "name": "wallstreetbets_wins",
-    "url": "https://www.reddit.com/r/wallstreetbets_wins/.rss",
-    "category": "الاسهم"
-  },
-  {
-    "name": "WallStreetbetsELITE",
-    "url": "https://www.reddit.com/r/WallStreetbetsELITE/.rss",
-    "category": "الاسهم"
-  },
-  {
-    "name": "wallstreetbetsGER",
-    "url": "https://www.reddit.com/r/wallstreetbetsGER/.rss",
-    "category": "الاسهم"
-  },
-  {
-    "name": "Wall Street Silver",
-    "url": "https://www.reddit.com/r/Wallstreetsilver/.rss",
-    "category": "الاسهم"
-  },
-  {
-    "name": "Webull Penny Stocks",
-    "url": "https://www.reddit.com/r/WebullPennyStocks/.rss",
-    "category": "الاسهم"
-  },
-  {
-    "name": "Weed Stocks",
-    "url": "https://www.reddit.com/r/weedstocks/.rss",
-    "category": "الاسهم"
-  },
-  {
-    "name": "wallstreetbets2",
-    "url": "https://www.reddit.com/r/wallstreetbets2/.rss",
-    "category": "الاسهم"
-  },
-  {
-    "name": "wallstreetbets",
-    "url": "https://www.reddit.com/r/wallstreetbets/.rss",
-    "category": "الاسهم"
-  },
-  {
-    "name": "EMJX",
-    "url": "https://www.reddit.com/r/EMJX/.rss",
-    "category": "الاسهم"
-  },
-  {
-    "name": "Biotech & Pharma Stock",
-    "url": "https://www.reddit.com/r/biotech_stocks/.rss",
-    "category": "الاسهم"
-  },
-  {
-    "name": "10xPennyStocks",
-    "url": "https://www.reddit.com/r/10xPennyStocks/.rss",
-    "category": "الاسهم"
-  },
-  {
-    "name": "100xpennystock",
-    "url": "https://www.reddit.com/r/100xpennystock/.rss",
-    "category": "الاسهم"
-  },
-  {
-    "name": "Opendoor",
-    "url": "https://www.reddit.com/r/opendoor/.rss",
-    "category": "الاسهم"
-  },
-  {
-    "name": "GameStop Stock",
-    "url": "https://www.reddit.com/r/GME/.rss",
-    "category": "الاسهم"
-  },
-  {
-    "name": "BiopharmaStocks",
-    "url": "https://www.reddit.com/r/BiopharmaStocks/.rss",
-    "category": "الاسهم"
-  },
-  {
-    "name": "Bitcoin for Beginners",
-    "url": "https://www.reddit.com/r/BitcoinBeginners/.rss",
-    "category": "كريبتو"
-  },
-  {
-    "name": "bitcoin_com",
-    "url": "https://www.reddit.com/r/bitcoin_com/.rss",
-    "category": "كريبتو"
-  },
-  {
-    "name": "CryptoMoonShots",
-    "url": "https://www.reddit.com/r/CryptoMoonShots/.rss",
-    "category": "كريبتو"
-  },
-  {
-    "name": "CryptoMarkets",
-    "url": "https://www.reddit.com/r/CryptoMarkets/.rss",
-    "category": "كريبتو"
-  },
-  {
-    "name": "CryptoCurrencies",
-    "url": "https://www.reddit.com/r/CryptoCurrencies/.rss",
-    "category": "كريبتو"
-  },
-  {
-    "name": "CryptoCurrency Memes",
-    "url": "https://www.reddit.com/r/cryptocurrencymemes/.rss",
-    "category": "كريبتو"
-  },
-  {
-    "name": "Aptos Cryptocurrency",
-    "url": "https://www.reddit.com/r/Aptos/.rss",
-    "category": "كريبتو"
-  },
-  {
-    "name": "Binance",
-    "url": "https://www.reddit.com/r/binance/.rss",
-    "category": "كريبتو"
-  },
-  {
-    "name": "Ethereum",
-    "url": "https://www.reddit.com/r/ethereum/.rss",
-    "category": "كريبتو"
-  },
-  {
-    "name": "Alternate Cryptocurrencies",
-    "url": "https://www.reddit.com/r/altcoin/.rss",
-    "category": "كريبتو"
-  },
-  {
-    "name": "SatoshiStreetBets",
-    "url": "https://www.reddit.com/r/SatoshiStreetBets/.rss",
-    "category": "كريبتو"
-  },
-  {
-    "name": "DeFi",
-    "url": "https://www.reddit.com/r/defi/.rss",
-    "category": "كريبتو"
-  },
-  {
-    "name": "RWA - Real World Asset Tokenization",
-    "url": "https://www.reddit.com/r/RWA/.rss",
-    "category": "كريبتو"
-  },
-  {
-    "name": "RWATimes",
-    "url": "https://www.reddit.com/r/RWATimes/.rss",
-    "category": "كريبتو"
-  },
-  {
-    "name": "Memecoins",
-    "url": "https://www.reddit.com/r/memecoins/.rss",
-    "category": "كريبتو"
-  },
-  {
-    "name": "Tokenomics",
-    "url": "https://www.reddit.com/r/tokenomics/.rss",
-    "category": "كريبتو"
-  },
-  {
-    "name": "Chainlink",
-    "url": "https://www.reddit.com/r/Chainlink/.rss",
-    "category": "كريبتو"
-  },
-  {
-    "name": "Smart Contracts",
-    "url": "https://www.reddit.com/r/smartcontracts/.rss",
-    "category": "كريبتو"
-  },
-  {
-    "name": "CryptoCurrency",
-    "url": "https://www.reddit.com/r/CryptoCurrency/.rss",
-    "category": "كريبتو"
-  },
-  {
-    "name": "Bitcoin Discussion",
-    "url": "https://www.reddit.com/r/btc/.rss",
-    "category": "كريبتو"
-  },
-  {
-    "name": "Sui",
-    "url": "https://www.reddit.com/r/sui/.rss",
-    "category": "كريبتو"
-  },
-  {
-    "name": "dogecoin",
-    "url": "https://www.reddit.com/r/dogecoin/.rss",
-    "category": "كريبتو"
-  },
-  {
-    "name": "Stellar XLM Lumens Trading",
-    "url": "https://www.reddit.com/r/xlm/.rss",
-    "category": "كريبتو"
-  },
-  {
-    "name": "litecoin",
-    "url": "https://www.reddit.com/r/litecoin/new/.rss",
-    "category": "كريبتو"
-  },
-  {
-    "name": "nanocurrency",
-    "url": "https://www.reddit.com/r/nanocurrency/new/.rss",
-    "category": "كريبتو"
-  },
-  {
-    "name": "memecoins (new)",
-    "url": "https://www.reddit.com/r/memecoins/new/.rss",
-    "category": "كريبتو"
-  },
-  {
-    "name": "OfficialTrumpCoin",
-    "url": "https://www.reddit.com/r/OfficialTrumpCoin/.rss",
-    "category": "كريبتو"
-  },
-  {
-    "name": "Hedera (HBAR)",
-    "url": "https://www.reddit.com/r/Hedera/.rss",
-    "category": "كريبتو"
-  },
-  {
-    "name": "ethtrader",
-    "url": "https://www.reddit.com/r/ethtrader/.rss",
-    "category": "كريبتو"
-  },
-  {
-    "name": "CryptoCurrencyFIRE",
-    "url": "https://www.reddit.com/r/CryptoCurrencyFIRE/.rss",
-    "category": "كريبتو"
-  },
-  {
-    "name": "CryptoCurrencyMAX",
-    "url": "https://www.reddit.com/r/CryptoCurrencyMAX/.rss",
-    "category": "كريبتو"
-  },
-  {
-    "name": "CryptoChartWatch",
-    "url": "https://www.reddit.com/r/CryptoChartWatch/.rss",
-    "category": "كريبتو"
-  },
-  {
-    "name": "Crypto General",
-    "url": "https://www.reddit.com/r/Crypto_General/.rss",
-    "category": "كريبتو"
-  },
-  {
-    "name": "CryptoScams",
-    "url": "https://www.reddit.com/r/CryptoScams/.rss",
-    "category": "كريبتو"
-  },
-  {
-    "name": "CryptoCommunityAfric",
-    "url": "https://www.reddit.com/r/CryptoCommunityAfric/.rss",
-    "category": "كريبتو"
-  },
-  {
-    "name": "Crypto Currency News Updates",
-    "url": "https://www.reddit.com/r/Crypto_Currency_News/.rss",
-    "category": "كريبتو"
-  },
-  {
-    "name": "BitcoinMarkets",
-    "url": "https://www.reddit.com/r/BitcoinMarkets/.rss",
-    "category": "كريبتو"
-  },
-  {
-    "name": "Buttcoin",
-    "url": "https://www.reddit.com/r/Buttcoin/.rss",
-    "category": "كريبتو"
-  },
-  {
-    "name": "bitcoincashSV",
-    "url": "https://www.reddit.com/r/bitcoincashSV/.rss",
-    "category": "كريبتو"
-  },
-  {
-    "name": "algotrading",
-    "url": "https://www.reddit.com/r/algotrading/.rss",
-    "category": "كريبتو"
-  },
-  {
-    "name": "AltScope",
-    "url": "https://www.reddit.com/r/AltScope/.rss",
-    "category": "كريبتو"
-  },
-  {
-    "name": "XRP",
-    "url": "https://www.reddit.com/r/XRP/.rss",
-    "category": "كريبتو"
-  },
-  {
-    "name": "ChartScout_io",
-    "url": "https://www.reddit.com/r/ChartScout_io/.rss",
-    "category": "كريبتو"
-  },
-  {
-    "name": "Cardano",
-    "url": "https://www.reddit.com/r/cardano/.rss",
-    "category": "كريبتو"
-  },
-  {
-    "name": "The Onion Comments",
-    "url": "https://theonion.com/comments/feed/",
-    "category": "الاخبار"
-  },
-  {
-    "name": "The Onion",
-    "url": "https://theonion.com/feed/",
-    "category": "الاخبار"
-  },
-  {
-    "name": "USIranWar",
-    "url": "https://www.reddit.com/r/USIranWar/.rss",
-    "category": "الاخبار"
-  },
-  {
-    "name": "IranWarReport",
-    "url": "https://www.reddit.com/r/IranWarReport/.rss",
-    "category": "الاخبار"
-  },
-  {
-    "name": "Iran",
-    "url": "https://www.reddit.com/r/iran/.rss",
-    "category": "الاخبار"
-  },
-  {
-    "name": "Politics",
-    "url": "https://www.reddit.com/r/politics/.rss",
-    "category": "الاخبار"
-  },
-  {
-    "name": "inthenews",
-    "url": "https://www.reddit.com/r/inthenews/.rss",
-    "category": "الاخبار"
-  },
-  {
-    "name": "World News",
-    "url": "https://www.reddit.com/r/worldnews/.rss",
-    "category": "الاخبار"
-  },
-  {
-    "name": "US and International News",
-    "url": "https://www.reddit.com/r/news/.rss",
-    "category": "الاخبار"
-  },
-  {
-    "name": "USNEWS",
-    "url": "https://www.reddit.com/r/USNEWS/.rss",
-    "category": "الاخبار"
-  },
-  {
-    "name": "Aliens",
-    "url": "https://www.reddit.com/r/aliens/.rss",
-    "category": "الاخبار"
-  }
+  {"name": "BBC World", "url": "https://feeds.bbci.co.uk/news/world/rss.xml", "category": "الاخبار"},
+  {"name": "BBC عربي", "url": "https://feeds.bbci.co.uk/arabic/rss.xml", "category": "الاخبار"},
+  {"name": "Al Jazeera", "url": "https://www.aljazeera.com/xml/rss/all.xml", "category": "الاخبار"},
+  {"name": "The Guardian World", "url": "https://www.theguardian.com/world/rss", "category": "الاخبار"},
+  {"name": "NPR News", "url": "https://feeds.npr.org/1001/rss.xml", "category": "الاخبار"},
+  {"name": "Top News & Analysis", "url": "https://www.cnbc.com/id/100003114/device/rss/rss.html", "category": "الاخبار"},
+  {"name": "CNBC - الاقتصاد", "url": "https://www.cnbc.com/id/20910258/device/rss/rss.html", "category": "الاقتصاد"},
+  {"name": "BBC Business", "url": "https://feeds.bbci.co.uk/news/business/rss.xml", "category": "الاقتصاد"},
+  {"name": "The Guardian Business", "url": "https://www.theguardian.com/business/rss", "category": "الاقتصاد"},
+  {"name": "OilPrice.com", "url": "https://oilprice.com/rss/main", "category": "الاقتصاد"},
+  {"name": "Federal Reserve", "url": "https://www.federalreserve.gov/feeds/press_all.xml", "category": "الاقتصاد"},
+  {"name": "Business Insider", "url": "https://feeds2.feedburner.com/businessinsider", "category": "الاقتصاد"},
+  {"name": "Silver - Google News", "url": "https://news.google.com/news/rss/search?q=xag&hl=en-US&gl=US&ceid=US:en", "category": "الاقتصاد"},
+  {"name": "CNBC - الأسواق", "url": "https://www.cnbc.com/id/10000664/device/rss/rss.html", "category": "الاسهم"},
+  {"name": "Yahoo Finance", "url": "https://finance.yahoo.com/news/rssindex", "category": "الاسهم"},
+  {"name": "Investing.com", "url": "https://www.investing.com/rss/news.rss", "category": "الاسهم"},
+  {"name": "MarketWatch.com - MarketWatch Breaking News Bulletins", "url": "https://feeds.content.dowjones.io/public/rss/mw_bulletins", "category": "الاسهم"},
+  {"name": "MarketWatch.com - Top Stories", "url": "https://feeds.content.dowjones.io/public/rss/mw_topstories", "category": "الاسهم"},
+  {"name": "Seeking Alpha: Stock Market Analysis", "url": "https://seekingalpha.com/feed.xml", "category": "الاسهم"},
+  {"name": "Stock Market News", "url": "https://www.investing.com/rss/news_25.rss", "category": "الاسهم"},
+  {"name": "Investing", "url": "https://www.cnbc.com/id/15839069/device/rss/rss.html", "category": "الاسهم"},
+  {"name": "Financial Times: Markets", "url": "https://www.ft.com/markets?format=rss", "category": "الاسهم"},
+  {"name": "GameStop - Google News", "url": "https://news.google.com/news/rss/search?q=%22gme%22%2C%22gamestop%22&hl=en-US&gl=US&ceid=US:en", "category": "الاسهم"},
+  {"name": "CoinDesk", "url": "https://www.coindesk.com/arc/outboundfeeds/rss/", "category": "كريبتو"},
+  {"name": "Cointelegraph", "url": "https://cointelegraph.com/rss", "category": "كريبتو"},
+  {"name": "Decrypt", "url": "https://decrypt.co/feed", "category": "كريبتو"},
+  {"name": "Bitcoin Magazine", "url": "https://bitcoinmagazine.com/.rss/full/", "category": "كريبتو"},
+  {"name": "The Block", "url": "https://www.theblock.co/rss.xml", "category": "كريبتو"},
+  {"name": "Bitcoin Optech", "url": "https://bitcoinops.org/feed.xml", "category": "كريبتو"},
+  {"name": "CoinSpeaker", "url": "https://www.coinspeaker.com/news/feed/", "category": "كريبتو"},
+  {"name": "Kraken Blog", "url": "https://blog.kraken.com/feed/", "category": "كريبتو"},
+  {"name": "CoinGecko Buzz", "url": "https://www.coingecko.com/learn.atom", "category": "كريبتو"},
+  {"name": "Cointribune", "url": "https://www.cointribune.com/feed/", "category": "كريبتو"},
+  {"name": "Trustnodes", "url": "https://www.trustnodes.com/feed", "category": "كريبتو"},
+  {"name": "CriptoNoticias – Bitcoin, Blockchain y criptomonedas", "url": "https://www.criptonoticias.com/feed/", "category": "كريبتو"},
+  {"name": "Coindoo – Bitcoin & Altcoin News and Reviews", "url": "https://coindoo.com/feed/", "category": "كريبتو"},
+  {"name": "Bitcoin Network, News, Charts, Guides & Analysis", "url": "https://www.livebitcoinnews.com/feed/", "category": "كريبتو"},
+  {"name": "Bitcoin News, Bitcoins Kaufen, Bitcoin Kurs, Mining uvm. | BTC-Echo", "url": "https://www.btc-echo.de/feed/", "category": "كريبتو"},
+  {"name": "Coin Bureau", "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCqK_GSMbpiV8spgD3ZGloSw", "category": "كريبتو"},
+  {"name": "BeInCrypto", "url": "https://beincrypto.com/feed/", "category": "كريبتو"},
+  {"name": "Ethereum Blog", "url": "https://blog.ethereum.org/en/feed.xml", "category": "كريبتو"},
+  {"name": "Coingape", "url": "https://coingape.com/feed/", "category": "كريبتو"},
+  {"name": "NewsBTC", "url": "https://www.newsbtc.com/feed/", "category": "كريبتو"},
+  {"name": "Journal du Coin", "url": "https://journalducoin.com/feed/", "category": "كريبتو"},
+  {"name": "Coin News", "url": "https://feeds.feedburner.com/CoinNewsnet", "category": "كريبتو"},
+  {"name": "Bitcoinist.net", "url": "https://bitcoinist.com/feed/", "category": "كريبتو"},
+  {"name": "Coinjournal", "url": "https://feeds.feedburner.com/coinjournal", "category": "كريبتو"},
+  {"name": "Bitcoin News", "url": "https://news.bitcoin.com/feed/", "category": "كريبتو"},
+  {"name": "\"sui\" - Google News", "url": "https://news.google.com/news/rss/search?q=sui&hl=en-US&gl=US&ceid=US:en", "category": "كريبتو"},
+  {"name": "Release notes from chainlink", "url": "https://github.com/smartcontractkit/chainlink/releases.atom", "category": "كريبتو"},
+  {"name": "\"Chainlink\" - Google News", "url": "https://news.google.com/news/rss/search?q=Chainlink&hl=en", "category": "كريبتو"},
+  {"name": "Chainlink", "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCnjkrlqaWEBSnKZQ71gdyFA", "category": "كريبتو"},
+  {"name": "Real Vision Crypto", "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCGXWKlq1Oxr3ddEtmKhAkPg", "category": "كريبتو"},
+  {"name": "\"dogecoin\" - Google News", "url": "https://news.google.com/news/rss/search?q=dogecoin&hl=en-US&gl=US&ceid=US:en", "category": "كريبتو"},
+  {"name": "Unchained Podcast", "url": "https://unchainedcrypto.com/feed/", "category": "كريبتو"},
+  {"name": "TheNewsCrypto – Blockchain & Cryptocurrency News Media | Crypto Guide", "url": "https://thenewscrypto.com/feed/", "category": "كريبتو"},
+  {"name": "The Cryptonomist", "url": "https://cryptonomist.ch/feed/", "category": "كريبتو"},
+  {"name": "Krown's Crypto Cave", "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCnwxzpFzZNtLH8NgTeAROFA", "category": "كريبتو"},
+  {"name": "Cryptocurrencies | The Guardian", "url": "https://www.theguardian.com/technology/cryptocurrencies/rss", "category": "كريبتو"},
+  {"name": "321 Crypto", "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UClf1NZB9mFLnMDiwVWsBi9w", "category": "كريبتو"},
+  {"name": "Cryptomonnaies : Toute l’actualité sur Le Monde.fr.", "url": "https://www.lemonde.fr/cryptomonnaies/rss_full.xml", "category": "كريبتو"},
+  {"name": "Crypto Tips", "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCavTvSwEoRABvnPtLg0e6LQ", "category": "كريبتو"},
+  {"name": "cryptocurrency - Google News", "url": "http://news.google.com/news?hl=en&gl=us&q=cryptocurrency&um=1&ie=UTF-8&output=rss", "category": "كريبتو"},
+  {"name": "Crypto Currency News", "url": "https://cryptocurrencynews.com/feed/", "category": "كريبتو"},
+  {"name": "Crypto News France", "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCz8MkF5U6HeqLwsGBzTxQ3w", "category": "كريبتو"},
+  {"name": "CNBC Crypto Trader", "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCN9Nj4tjXbVTLYWN0EKly_Q", "category": "كريبتو"},
+  {"name": "Bitcoin Insider - Updated news about bitcoin and all cryptocurrencies", "url": "https://www.bitcoininsider.org/rss.xml", "category": "كريبتو"},
+  {"name": "Cryptoworld", "url": "https://cryptoworld.su/feed/", "category": "كريبتو"},
+  {"name": "Crypto Trader Digest", "url": "https://cryptohayes.substack.com/feed", "category": "كريبتو"},
+  {"name": "Crypto Futur", "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCTP_QgORjbiMO4jL8NtGl_A", "category": "كريبتو"},
+  {"name": "Cryptomundo", "url": "https://cryptomundo.com/feed/", "category": "كريبتو"},
+  {"name": "Opinions et analyses des crypto-monnaies", "url": "https://fr.investing.com/rss/302.rss", "category": "كريبتو"},
+  {"name": "CryptosRUs", "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCI7M65p3A-D3P4v5qW8POxQ", "category": "كريبتو"},
+  {"name": "CryptoNewsZ", "url": "https://www.cryptonewsz.com/feed/", "category": "كريبتو"},
+  {"name": "Cryptocurrency Opinion & Analysis", "url": "https://www.investing.com/rss/302.rss", "category": "كريبتو"},
+  {"name": "Crypto-monnaies – Presse-Citron", "url": "https://www.presse-citron.net/category/crypto-monnaies/feed/", "category": "كريبتو"},
+  {"name": "Cryptoast - Bitcoin et Cryptomonnaies", "url": "https://anchor.fm/s/1f189c68/podcast/rss", "category": "كريبتو"},
+  {"name": "Crypto News Flash", "url": "https://www.crypto-news-flash.com/feed/", "category": "كريبتو"},
+  {"name": "Crypto Insider – Bitcoin and Blockchain News", "url": "https://cryptoinsider.media/feed/", "category": "كريبتو"},
+  {"name": "Financial Underground Kingdom - Cryptocurrency Blog", "url": "https://fuk.io/feed/", "category": "كريبتو"},
+  {"name": "The Crypto Lark", "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCl2oCaw8hdR_kbqyqd2klIA", "category": "كريبتو"},
+  {"name": "iProUp.com - Información imprescindible sobre nuevas tecnologías. Startups, Fintech, Cryptomonedas, Blockchain e Innovación", "url": "https://www.iproup.com/rss/home", "category": "كريبتو"},
+  {"name": "Unchained: Big Ideas From The Worlds Of Blockchain And Cryptocurrency", "url": "https://feeds.megaphone.fm/LSHML4761942757", "category": "كريبتو"},
+  {"name": "Toute l'actualité crypto, NFT et Web3 sur Coin Academy", "url": "https://coinacademy.fr/actu/gn", "category": "كريبتو"},
+  {"name": "Crypto-News.net", "url": "https://www.crypto-news.net/feed/", "category": "كريبتو"},
+  {"name": "BitBoy Crypto", "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCjemQfjaXAzA-95RKoy9n_g", "category": "كريبتو"},
+  {"name": "Cryptopolitan", "url": "https://www.cryptopolitan.com/feed/", "category": "كريبتو"},
+  {"name": "Enter The Crypto Matrix", "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCefQC4Y-X9MBRuYBKc2waiQ", "category": "كريبتو"},
+  {"name": "Cryptocurrency encyclopedia | Cryptocurrency information | Cryptocurrency News", "url": "https://coinpedia.org/feed/", "category": "كريبتو"},
+  {"name": "\"crypto\" - Google News", "url": "https://news.google.com/news/rss/search?q=crypto&hl=en", "category": "كريبتو"},
+  {"name": "Grand Angle Crypto", "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCT5FYQ_io06t7aY8rShgzvA", "category": "كريبتو"},
+  {"name": "crypto.news", "url": "https://crypto.news/feed/", "category": "كريبتو"},
+  {"name": "Actualités sur les crypto-monnaies", "url": "https://fr.investing.com/rss/news_301.rss", "category": "كريبتو"},
+  {"name": "The Bitcoin News - Decentralised Bitcoin and Crypto News", "url": "https://thebitcoinnews.com/feed/", "category": "كريبتو"},
+  {"name": "CryptoNinjas", "url": "https://www.cryptoninjas.net/feed/", "category": "كريبتو"},
+  {"name": "Cryptoast", "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCD9yJ3yOv6hCMeYLYAVi7zw", "category": "كريبتو"},
+  {"name": "cryptocurrency - Google News", "url": "https://news.google.com/news/rss/search/section/q/cryptocurrency/cryptocurrency?hl=en&gl=US", "category": "كريبتو"},
+  {"name": "Crypto – Crunchbase News", "url": "https://news.crunchbase.com/sections/crypto/feed/", "category": "كريبتو"},
+  {"name": "Bloomberg Crypto", "url": "https://www.bloomberg.com/feeds/crypto/news.rss", "category": "كريبتو"},
+  {"name": "Cryptonews", "url": "https://cryptonews.com/fr/news/feed/", "category": "كريبتو"},
+  {"name": "Cryptocurrency News", "url": "https://www.investing.com/rss/news_301.rss", "category": "كريبتو"},
+  {"name": "CryptoPotato", "url": "https://cryptopotato.com/feed/", "category": "كريبتو"},
+  {"name": "Crypto Daily", "url": "https://cryptodaily.co.uk/feed/", "category": "كريبتو"},
+  {"name": "cryptocurrency – TechCrunch", "url": "https://techcrunch.com/tag/cryptocurrency/feed/", "category": "كريبتو"},
+  {"name": "Cryptonaute", "url": "https://cryptonaute.fr/feed/", "category": "كريبتو"},
+  {"name": "Cryptonews", "url": "https://cryptonews.com/news/feed/", "category": "كريبتو"},
+  {"name": "Cryptoast", "url": "https://cryptoast.fr/feed/", "category": "كريبتو"},
+  {"name": "CryptoSlate", "url": "https://cryptoslate.com/feed/", "category": "كريبتو"},
+  {"name": "bitcoin OR blockchain OR cryptocurrency - Google News", "url": "https://news.google.com/news/rss/search/section/q/bitcoin%20OR%20blockchain%20OR%20cryptocurrency/bitcoin%20OR%20blockchain%20OR%20cryptocurrency?hl=en&gl=US", "category": "كريبتو"},
+  {"name": "Cryptocurrency| Finance Magnates", "url": "https://www.financemagnates.com/cryptocurrency/feed/", "category": "كريبتو"},
+  {"name": "Crypto Briefing", "url": "https://cryptobriefing.com/feed/", "category": "كريبتو"},
+  {"name": "Skift", "url": "https://skift.com/feed/", "category": "سفر"},
+  {"name": "The Onion (ساخر)", "url": "https://theonion.com/feed/", "category": "عام"}
 ]
