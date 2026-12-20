@@ -1,12 +1,597 @@
 [
   {
+    "id": "https://www.bbc.com/arabic/articles/c30rrwgk4yweo#0",
+    "title": "استهداف محطة غاز في جدة، والتحالف يتوعد بـ \"رد حازم\"",
+    "link": "https://www.bbc.com/arabic/articles/c30rrwgk4yweo?at_medium=RSS&at_campaign=rss",
+    "pubDate": "2026-12-20T15:23:50.000Z",
+    "description": "استهداف محطة للغاز في مدينة جدة السعودية، بعد ساعات من تحذيرات أطلقتها جماعة الحوثي، والتحالف العسكري الذي تقوده المملكة يتوعد بالرد بحزم على \"الهجمات الممنهجة ضد المدنيين والمنشآت المدنية\".",
+    "sourceName": "BBC عربي",
+    "category": "الاخبار",
+    "media": {
+      "image": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/2337/live/5a135110-fc73-11f1-a601-dfcf3c550564.jpg",
+      "video": null
+    }
+  },
+  {
+    "id": "4df28666-4c67-4eb2-84f9-1450ac7fbfb1",
+    "title": "Three charts that depict Micron’s money-making metamorphosis",
+    "link": "https://www.marketwatch.com/bulletins/redirect/go?g=4df28666-4c67-4eb2-84f9-1450ac7fbfb1&mod=mw_rss_bulletins",
+    "pubDate": "2026-12-20T15:23:04.000Z",
+    "description": "",
+    "sourceName": "MarketWatch.com - MarketWatch Breaking News Bulletins",
+    "category": "الاسهم",
+    "media": {
+      "image": null,
+      "video": null
+    }
+  },
+  {
+    "id": "CBMilAFBVV95cUxPNTV0LUlnUHdtNWdfa2hrc1Rob085cUptNENFVDBNMFBfcElYaEVtQjlwYmhFRnFVZ2RXZTRYOFJyX2V3cW14ekY0QjVaMlRNSVpFZ1BnaTdmRUp4TmdYYUxZeEFwVDdNLUlRLXktd19XTFlFal93WVY3TTdoRDl4V3hLYzFRdkpTUzl4cW1QMWhJbThh",
+    "title": "Dogecoin fell 3.36% in one hour to $0.04923, wh... - Pluang",
+    "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPNTV0LUlnUHdtNWdfa2hrc1Rob085cUptNENFVDBNMFBfcElYaEVtQjlwYmhFRnFVZ2RXZTRYOFJyX2V3cW14ekY0QjVaMlRNSVpFZ1BnaTdmRUp4TmdYYUxZeEFwVDdNLUlRLXktd19XTFlFal93WVY3TTdoRDl4V3hLYzFRdkpTUzl4cW1QMWhJbThh?oc=5",
+    "pubDate": "2026-12-20T15:22:06.000Z",
+    "description": "Dogecoin fell 3.36% in one hour to $0.04923, wh...  Pluang",
+    "sourceName": "\"dogecoin\" - Google News",
+    "category": "كريبتو",
+    "media": {
+      "image": null,
+      "video": null
+    }
+  },
+  {
+    "id": "CBMitgFBVV95cUxOa3FYZjZzZkltdGhyaDQ2Uzd2aXRZMkEzMl9xRjdZakI4WkJhWldNYmxLdm9lZjV6MVlNUkdMYjB0VHZvWUJVTTJULXJNa3laQU8wOHNZbjU4bEFyZ21GOTl1OWk5VHRIaVdyc3pxZjFiLVI1bjRnMlVkbkEyMDdON2plRTBTdXVuZ0w0TU56bXppUk9QRDFIOUZuV2o3RGVGQ0pfY2xzelZVQ0tuQXAyV1lkc0VZUQ",
+    "title": "Dogecoin price on Dec 20, 2026 at 11am EST Crypto Prediction Market - Robinhood",
+    "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOa3FYZjZzZkltdGhyaDQ2Uzd2aXRZMkEzMl9xRjdZakI4WkJhWldNYmxLdm9lZjV6MVlNUkdMYjB0VHZvWUJVTTJULXJNa3laQU8wOHNZbjU4bEFyZ21GOTl1OWk5VHRIaVdyc3pxZjFiLVI1bjRnMlVkbkEyMDdON2plRTBTdXVuZ0w0TU56bXppUk9QRDFIOUZuV2o3RGVGQ0pfY2xzelZVQ0tuQXAyV1lkc0VZUQ?oc=5",
+    "pubDate": "2026-12-20T15:19:34.000Z",
+    "description": "Dogecoin price on Dec 20, 2026 at 11am EST Crypto Prediction Market  Robinhood",
+    "sourceName": "\"crypto\" - Google News",
+    "category": "كريبتو",
+    "media": {
+      "image": null,
+      "video": null
+    }
+  },
+  {
+    "id": "https://www.criptonoticias.com/?p=695551",
+    "title": "Nueva norma en Brasil limita cuándo puedes usar el dinero que recibes en tu cuenta",
+    "link": "https://www.criptonoticias.com/regulacion/nueva-norma-brasil-limita-cuando-puedes-usar-dinero/",
+    "pubDate": "2026-12-20T15:19:00.000Z",
+    "description": "El Banco Central restringirá la disponibilidad de fondos recibidos durante las noches, los fines de semana y los días feriados.\nLa nota Nueva norma en Brasil limita cuándo puedes usar el dinero que recibes en tu cuenta se publicó primero en CriptoNoticias - Noticias de Bitcoin, Ethereum y criptomonedas.",
+    "sourceName": "CriptoNoticias – Bitcoin, Blockchain y criptomonedas",
+    "category": "كريبتو",
+    "media": {
+      "image": null,
+      "video": null
+    }
+  },
+  {
+    "id": "https://www.aljazeera.com/?t=1797771163",
+    "title": "Trump’s Iran dilemma: Is ‘no war, no peace’ working?",
+    "link": "https://www.aljazeera.com/video/the-bottom-line/2026/12/20/trumps-iran-dilemma-is-no-war-no-peace-working?traffic_source=rss",
+    "pubDate": "2026-12-20T15:16:10.000Z",
+    "description": "Analyst Vali Nasr argues that Trump cannot sign a deal with Iran because it would be 'politically costly' at home.",
+    "sourceName": "Al Jazeera",
+    "category": "الاخبار",
+    "media": {
+      "image": null,
+      "video": null
+    }
+  },
+  {
+    "id": "4978993",
+    "title": "3 'SWAN' REITs For 2027: Up To 7.8% Yields",
+    "link": "https://seekingalpha.com/article/4978993-three-swan-reits-for-2027-up-to-7-8-percent-yields?source=feed_all_articles",
+    "pubDate": "2026-12-20T15:15:00.000Z",
+    "description": "",
+    "sourceName": "Seeking Alpha: Stock Market Analysis",
+    "category": "الاسهم",
+    "media": {
+      "image": null,
+      "video": null
+    }
+  },
+  {
+    "id": "a87f211c-aaf3-4359-b97f-539796b06a3c",
+    "title": "It’s rare for stocks to fall 5% in December and then turn positive. Stay tuned.",
+    "link": "https://www.marketwatch.com/bulletins/redirect/go?g=a87f211c-aaf3-4359-b97f-539796b06a3c&mod=mw_rss_bulletins",
+    "pubDate": "2026-12-20T15:13:20.000Z",
+    "description": "",
+    "sourceName": "MarketWatch.com - MarketWatch Breaking News Bulletins",
+    "category": "الاسهم",
+    "media": {
+      "image": null,
+      "video": null
+    }
+  },
+  {
+    "id": "4979287",
+    "title": "IGRO: Best Of Its Group For International Dividend Growth (Rating Upgrade)",
+    "link": "https://seekingalpha.com/article/4979287-igro-best-of-its-group-for-international-dividend-growth-upgrade?source=feed_all_articles",
+    "pubDate": "2026-12-20T15:12:42.000Z",
+    "description": "",
+    "sourceName": "Seeking Alpha: Stock Market Analysis",
+    "category": "الاسهم",
+    "media": {
+      "image": null,
+      "video": null
+    }
+  },
+  {
+    "id": "https://www.theguardian.com/world/live/2026/dec/20/israel-benjamin-netanyahu-protests-gadi-eisenkot-tel-aviv-yair-golan-police-injured-latest-news-updates",
+    "title": "Israel security minister accuses Netanyahu of ‘inciting hatred’ against police amid anti-government protests – latest updates",
+    "link": "https://www.theguardian.com/world/live/2026/dec/20/israel-benjamin-netanyahu-protests-gadi-eisenkot-tel-aviv-yair-golan-police-injured-latest-news-updates",
+    "pubDate": "2026-12-20T15:11:13.000Z",
+    "description": "At least 45 people, including many officers, were injured after a night of protests in Tel Aviv\nWe have video from the streets of Tel Aviv yesterday, where violent protesters wounded a number of police officers.\nPolice responded by deploying water cannon, mounted officers and stun grenades to break up and dispel rioters.\nIbrahim Amash: The resident of Jisr az-Zarqa said his armed attackers beat him, shouted racist slogans and extensively damaged his car, and despite his calls for help, police on",
+    "sourceName": "The Guardian World",
+    "category": "الاخبار",
+    "media": {
+      "image": "https://i.guim.co.uk/img/media/fb1692c1fedc4ae4b626a6b466f224ff30f64ba8/371_0_4299_3440/master/4299.jpg?width=140&quality=85&auto=format&fit=max&s=4781220b8a3d67c2377dbacbc8801520",
+      "video": null
+    }
+  },
+  {
+    "id": "CBMieEFVX3lxTE43ZjR2OFZ6OG45bWlPVWNFNW5aUDVTeHM2N0VmbUJkMDd6VHpzTG8ya21jbkl4TGtwazF4SHpCdm1IQi1ieVJzTG1hZzExNGc5WVpGOUVDb2JDVWFkRmM5a2lYTlpoYXowdGdDYTlFdW1CbEVhdHR6Qw",
+    "title": "North Korea moves stolen crypto in minutes, but cashing out still takes months - Crypto Briefing",
+    "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE43ZjR2OFZ6OG45bWlPVWNFNW5aUDVTeHM2N0VmbUJkMDd6VHpzTG8ya21jbkl4TGtwazF4SHpCdm1IQi1ieVJzTG1hZzExNGc5WVpGOUVDb2JDVWFkRmM5a2lYTlpoYXowdGdDYTlFdW1CbEVhdHR6Qw?oc=5",
+    "pubDate": "2026-12-20T15:09:03.000Z",
+    "description": "North Korea moves stolen crypto in minutes, but cashing out still takes months  Crypto Briefing",
+    "sourceName": "\"crypto\" - Google News",
+    "category": "كريبتو",
+    "media": {
+      "image": null,
+      "video": null
+    }
+  },
+  {
+    "id": "https://www.bbc.com/arabic/articles/cxr55n3e289do#0",
+    "title": "مقتل شخصين في انفجار بطهران، ووسائل إعلام إيرانية تصف الحادث بـ \"عملية اغتيال\"",
+    "link": "https://www.bbc.com/arabic/articles/cxr55n3e289do?at_medium=RSS&at_campaign=rss",
+    "pubDate": "2026-12-20T15:08:01.000Z",
+    "description": "أفادت وسائل إعلام إيرانية بمقتل خبير بارز وسائقه في انفجار غربي طهران، فيما أعلنت إيران إغلاق مؤسساتها الحكومية الثلاثاء لترشيد استهلاك الطاقة.",
+    "sourceName": "BBC عربي",
+    "category": "الاخبار",
+    "media": {
+      "image": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/14e7/live/6f69ee30-fc81-11f1-a601-dfcf3c550564.jpg",
+      "video": null
+    }
+  },
+  {
+    "id": "CBMirwFBVV95cUxNVHNveWNtM3hDcEQ3RWJqTzRzRUx3N0dQT2IxRnZtdjlzQ2Vpa01Pb3BtYThUdHlwMjhwUFRHbXU2Mkg1aDVfd2pCZ255aTRMdjVhRThZNld1NzNDOElGMndQa3hDOUVlUHl1SWNlN05WSWxVckF6SDJRcEgzVUlxd3FIMk5vRDhGWjVDMkk4aTdoWlRubEZDRG85RExDSFkxMmJvWEc1X2I4WXdzci1B",
+    "title": "XRP price at Dec 20, 2026 at 11am EST Crypto Prediction Market - Robinhood",
+    "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNVHNveWNtM3hDcEQ3RWJqTzRzRUx3N0dQT2IxRnZtdjlzQ2Vpa01Pb3BtYThUdHlwMjhwUFRHbXU2Mkg1aDVfd2pCZ255aTRMdjVhRThZNld1NzNDOElGMndQa3hDOUVlUHl1SWNlN05WSWxVckF6SDJRcEgzVUlxd3FIMk5vRDhGWjVDMkk4aTdoWlRubEZDRG85RExDSFkxMmJvWEc1X2I4WXdzci1B?oc=5",
+    "pubDate": "2026-12-20T15:07:38.000Z",
+    "description": "XRP price at Dec 20, 2026 at 11am EST Crypto Prediction Market  Robinhood",
+    "sourceName": "\"crypto\" - Google News",
+    "category": "كريبتو",
+    "media": {
+      "image": null,
+      "video": null
+    }
+  },
+  {
+    "id": "CBMirwFBVV95cUxPZEw2T2dvb0pNWjJPZ3U5ZGxjNndRSFQtOC1jUDVNT2pNSXJsbi1yMXZ3MFo2NnpOX3MxeEQyVnJ5QTBrbGxBbW43RjVibDNTWjBPbUprTUc5UHFYNWNNRnd4eHhvbkM4aFlMM0Q4dUljblpZRlpraGs4NXBfUG9MZ3BBMDRMemZKZDdjUlBoTkd0Z0xOUVcxRU51eDRKQzliYXhhb21UM3ZLRnNTbnhF",
+    "title": "SOL price on Dec 20, 2026 at 11am EST Crypto Prediction Market - Robinhood",
+    "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPZEw2T2dvb0pNWjJPZ3U5ZGxjNndRSFQtOC1jUDVNT2pNSXJsbi1yMXZ3MFo2NnpOX3MxeEQyVnJ5QTBrbGxBbW43RjVibDNTWjBPbUprTUc5UHFYNWNNRnd4eHhvbkM4aFlMM0Q4dUljblpZRlpraGs4NXBfUG9MZ3BBMDRMemZKZDdjUlBoTkd0Z0xOUVcxRU51eDRKQzliYXhhb21UM3ZLRnNTbnhF?oc=5",
+    "pubDate": "2026-12-20T15:07:37.000Z",
+    "description": "SOL price on Dec 20, 2026 at 11am EST Crypto Prediction Market  Robinhood",
+    "sourceName": "\"crypto\" - Google News",
+    "category": "كريبتو",
+    "media": {
+      "image": null,
+      "video": null
+    }
+  },
+  {
+    "id": "https://www.businessinsider.com/mom-ai-generated-grandchildren-photo-pregnancy-pressure-2026-12",
+    "title": "My mom showed me what my future babies might look like using AI. I didn't expect to like seeing them.",
+    "link": "https://www.businessinsider.com/mom-ai-generated-grandchildren-photo-pregnancy-pressure-2026-12",
+    "pubDate": "2026-12-20T15:07:01.000Z",
+    "description": "My mom's eagerness for grandchildren added to my fertility anxiety after cancer. An AI-generated family photo brought those feelings to the surface.",
+    "sourceName": "Business Insider",
+    "category": "الاقتصاد",
+    "media": {
+      "image": "https://i.insider.com/6b19de08cc2b68f64e732297?format=jpeg",
+      "video": null
+    }
+  },
+  {
+    "id": "https://www.investing.com/news/company-news/grace-meng-reports-alphabet-purchases-and-l3harris-sale-93CH-5097148",
+    "title": "Grace Meng reports Alphabet purchases and L3Harris sale",
+    "link": "https://www.investing.com/news/company-news/grace-meng-reports-alphabet-purchases-and-l3harris-sale-93CH-5097148",
+    "pubDate": "2026-12-20T15:06:00.000Z",
+    "description": "",
+    "sourceName": "Investing.com",
+    "category": "الاسهم",
+    "media": {
+      "image": null,
+      "video": null
+    }
+  },
+  {
+    "id": "https://www.aljazeera.com/?t=1797778367",
+    "title": "Rohingya ‘held for ransom’ on uninhabited Thai island",
+    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/20/rohingya-held-for-ransom-on-uninhabited-thai-island?traffic_source=rss",
+    "pubDate": "2026-12-20T15:03:17.000Z",
+    "description": "Over 100 people from Bangladesh, Myanmar, and ethnic Rohingya, have been found on an uninhabited island in Thailand.",
+    "sourceName": "Al Jazeera",
+    "category": "الاخبار",
+    "media": {
+      "image": null,
+      "video": null
+    }
+  },
+  {
+    "id": "https://decrypt.co/?p=385402",
+    "title": "North Korea Can Drain a Crypto Exchange in Minutes. Cashing Out Still Takes Months",
+    "link": "https://decrypt.co/385402/north-korea-drain-crypto-exchange-minutes-cashing-takes-months",
+    "pubDate": "2026-12-20T15:01:04.000Z",
+    "description": "Chainalysis says North Korea now moves stolen stablecoins in minutes using cross-chain bridges, mixers and automation—but faster freezes locked up a record share of October's Binance haul.",
+    "sourceName": "Decrypt",
+    "category": "كريبتو",
+    "media": {
+      "image": "https://cdn.decrypt.co/wp-content/uploads/2026/02/dprk-north-korea-hacker-decrypt-style-gID_7.jpg",
+      "video": null
+    }
+  },
+  {
+    "id": "CBMinwFBVV95cUxPMzhaY2c2MXg3V0Y4S0JydE9fV1JlblhHM2tLVW5hUFdnRDNmZzJuSWVwRmR3UEhKU2RWUklKRm94VUk5UC12bFdZSThaTHVqeFZRejd3bDBKRk5FRlRadF9jYmpMc3RjeC1fUHA5dzFzckd1YmJaNGo0Wm1STDRPeVAyMWFmR1prUldINXRFNzNWMEhab0w0bUtuc3NMMGs",
+    "title": "North Korea Can Drain a Crypto Exchange in Minutes. Cashing Out Still Takes Months - Yahoo Finance",
+    "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPMzhaY2c2MXg3V0Y4S0JydE9fV1JlblhHM2tLVW5hUFdnRDNmZzJuSWVwRmR3UEhKU2RWUklKRm94VUk5UC12bFdZSThaTHVqeFZRejd3bDBKRk5FRlRadF9jYmpMc3RjeC1fUHA5dzFzckd1YmJaNGo0Wm1STDRPeVAyMWFmR1prUldINXRFNzNWMEhab0w0bUtuc3NMMGs?oc=5",
+    "pubDate": "2026-12-20T15:01:04.000Z",
+    "description": "North Korea Can Drain a Crypto Exchange in Minutes. Cashing Out Still Takes Months  Yahoo Finance",
+    "sourceName": "\"crypto\" - Google News",
+    "category": "كريبتو",
+    "media": {
+      "image": null,
+      "video": null
+    }
+  },
+  {
+    "id": "WP-MKTW-0005396119",
+    "title": "How Micron morphed into one of America’s biggest moneymakers — in three charts",
+    "link": "https://www.marketwatch.com/story/how-micron-morphed-into-one-of-americas-biggest-moneymakers-in-three-charts-6a10ffa7?mod=mw_rss_topstories",
+    "pubDate": "2026-12-20T15:01:00.000Z",
+    "description": "Within the S&P 500, only Nvidia is set to deliver more operating profit than Micron next year.",
+    "sourceName": "MarketWatch.com - Top Stories",
+    "category": "الاسهم",
+    "media": {
+      "image": "https://images.mktw.net/im-37186273",
+      "video": null
+    }
+  },
+  {
+    "id": "https://www.investing.com/news/insider-trading-news/ceribell-director-sells-741000-in-common-stock-93CH-5097144",
+    "title": "Ceribell director sells $741,000 in common stock",
+    "link": "https://www.investing.com/news/insider-trading-news/ceribell-director-sells-741000-in-common-stock-93CH-5097144",
+    "pubDate": "2026-12-20T15:00:53.000Z",
+    "description": "",
+    "sourceName": "Investing.com",
+    "category": "الاسهم",
+    "media": {
+      "image": null,
+      "video": null
+    }
+  },
+  {
+    "id": "https://www.investing.com/news/insider-trading-news/colony-bankcorp-executive-vp-lee-bagwell-buys-6238-in-stock-93CH-5097145",
+    "title": "Colony Bankcorp executive VP Lee Bagwell buys $6,238 in stock",
+    "link": "https://www.investing.com/news/insider-trading-news/colony-bankcorp-executive-vp-lee-bagwell-buys-6238-in-stock-93CH-5097145",
+    "pubDate": "2026-12-20T15:00:53.000Z",
+    "description": "",
+    "sourceName": "Investing.com",
+    "category": "الاسهم",
+    "media": {
+      "image": null,
+      "video": null
+    }
+  },
+  {
+    "id": "https://cryptoslate.com/?p=594395",
+    "title": "Bitcoin slips below $47,000 as weekend spot buying fades",
+    "link": "https://cryptoslate.com/bitcoin-slips-below-47000-as-weekend-spot-buying-fades/",
+    "pubDate": "2026-12-20T15:00:50.000Z",
+    "description": "Selling elsewhere nearly offset Binance’s spot buying ahead of Monday’s U.S. stock market open.\nRead the full story on CryptoSlate\nUnderstand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox",
+    "sourceName": "CryptoSlate",
+    "category": "كريبتو",
+    "media": {
+      "image": "https://cryptoslate.com/wp-content/uploads/2026/12/bitcoin-weekend-step-down.webp",
+      "video": null
+    }
+  },
+  {
+    "id": "4979257",
+    "title": "This Week's Stock Market Rally May Not Last For Very Long",
+    "link": "https://seekingalpha.com/article/4979257-this-week-stock-market-rally-may-not-last-for-very-long?source=feed_all_articles",
+    "pubDate": "2026-12-20T15:00:00.000Z",
+    "description": "",
+    "sourceName": "Seeking Alpha: Stock Market Analysis",
+    "category": "الاسهم",
+    "media": {
+      "image": null,
+      "video": null
+    }
+  },
+  {
+    "id": "https://www.cointribune.com/?p=1027239",
+    "title": "Bitcoin : L’IA d’OpenAI s’invite dans les courbes elliptiques, le BTC menacé ?",
+    "link": "https://www.cointribune.com/bitcoin-l-ia-d-openai-sinvite-dans-les-courbes-elliptiques-le-btc-menace/",
+    "pubDate": "2026-12-20T15:00:00.000Z",
+    "description": "Sam Altman vient de relancer la fièvre autour de la sécurité crypto du Bitcoin en publiant une étude de 896 pages générée par un modèle d’IA d’OpenAI. Ce document s’attaque aux courbes elliptiques, pilier du réseau BTC. Mais, vos clés privées sont-elles réellement en danger ? IA : une annonce signée OpenAI sur les courbes […]\nL’article Bitcoin : L’IA d’OpenAI s’invite dans les courbes elliptiques, le BTC menacé ? est apparu en premier sur Cointribune.",
+    "sourceName": "Cointribune",
+    "category": "كريبتو",
+    "media": {
+      "image": "https://www.cointribune.com/app/uploads/2026/12/Bitcoin-IA-OpenAI-Sam-Altman.jpg",
+      "video": null
+    }
+  },
+  {
+    "id": "https://cryptodaily.co.uk/2026/12/analyst-maartunn-says-retail-doubts-eths-bounce-as-longs-fall-from-74",
+    "title": "Analyst Maartunn Says Retail Doubts ETH's Bounce as Longs Fall From 74%",
+    "link": "https://cryptodaily.co.uk/2026/12/analyst-maartunn-says-retail-doubts-eths-bounce-as-longs-fall-from-74",
+    "pubDate": "2026-12-20T14:59:42.000Z",
+    "description": "Retail traders on Binance cut Ether longs from 74% to 54% while ETH rose. Analyst Maartunn sees doubt in the bounce, with $1,730 resistance as the key test.",
+    "sourceName": "Crypto Daily",
+    "category": "كريبتو",
+    "media": {
+      "image": "https://images.cryptodaily.co.uk/space/posts/images/2026/12/c6930414b91c8319867e4555f3751c61f29f691a3d830e3156f7f46b29ad3425.webp",
+      "video": null
+    }
+  },
+  {
+    "id": "https://www.criptonoticias.com/?p=695539",
+    "title": "OpenAI afirma resolver un problema del milenio sobre curvas elípticas",
+    "link": "https://www.criptonoticias.com/tecnologia/openai-problema-milenio-curvas-elipticas-bitcoin/",
+    "pubDate": "2026-12-20T14:59:20.000Z",
+    "description": "El estudio trabaja con curvas sobre los números racionales infinitos, no sobre conjuntos finitos como los que usa la red Bitcoin. \nLa nota OpenAI afirma resolver un problema del milenio sobre curvas elípticas se publicó primero en CriptoNoticias - Noticias de Bitcoin, Ethereum y criptomonedas.",
+    "sourceName": "CriptoNoticias – Bitcoin, Blockchain y criptomonedas",
+    "category": "كريبتو",
+    "media": {
+      "image": null,
+      "video": null
+    }
+  },
+  {
+    "id": "WP-MKTW-0005395937",
+    "title": "Can stocks pull off the sort of Christmas miracle we haven’t seen in 18 years?",
+    "link": "https://www.marketwatch.com/story/can-stocks-pull-off-a-christmas-miracle-like-we-havent-seen-in-18-years-a3384e74?mod=mw_rss_topstories",
+    "pubDate": "2026-12-20T14:59:00.000Z",
+    "description": "All investors want for Christmas is to break even in December.",
+    "sourceName": "MarketWatch.com - Top Stories",
+    "category": "الاسهم",
+    "media": {
+      "image": "https://images.mktw.net/im-07525768",
+      "video": null
+    }
+  },
+  {
+    "id": "https://www.aljazeera.com/?t=1797775259",
+    "title": "Explosion near Tehran kills two in suspected assassination",
+    "link": "https://www.aljazeera.com/news/2026/12/20/explosion-near-tehran-kills-two-in-suspected-assassination?traffic_source=rss",
+    "pubDate": "2026-12-20T14:58:40.000Z",
+    "description": "Iran's judiciary orders an inquiry into the blast that killed 'senior expert' and his driver.",
+    "sourceName": "Al Jazeera",
+    "category": "الاخبار",
+    "media": {
+      "image": null,
+      "video": null
+    }
+  },
+  {
+    "id": "42ce88c7-51f0-54a6-9c57-6e3603e27c39",
+    "title": "Senate confirms SEC and CFTC commissioners as crypto, prediction markets oversight looms",
+    "link": "https://www.theblock.co/news/regulation/2026-12-20-senate-confirms-sec-cftc-commissioners-crypto-prediction-markets-oversight-looms-451179",
+    "pubDate": "2026-12-20T14:53:50.000Z",
+    "description": "On Sunday morning, the full Senate voted to put President Trump's commissioner picks in their spots at the SEC and CFTC.",
+    "sourceName": "The Block",
+    "category": "كريبتو",
+    "media": {
+      "image": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/GettyImages-2211986639-scaled.jpg",
+      "video": null
+    }
+  },
+  {
+    "id": "https://cryptoinsider.media/?p=4030",
+    "title": "A beginner’s guide to interacting with the ENS domain registry",
+    "link": "https://cryptoinsider.media/a-beginners-guide-to-interacting-with-the-ens-domain-registry/",
+    "pubDate": "2026-12-20T14:53:12.000Z",
+    "description": "The ENS registry, composed of the organolead compound TEL, serves as a knock inhibitor in gasoline. Its use resulted in massive neurological impacts, including an estimated 322 million lost IQ points worldwide according to a 2011 study.\nThe post A beginner’s guide to interacting with the ENS domain registry appeared first on Daily Crypto News.",
+    "sourceName": "Crypto Insider – Bitcoin and Blockchain News",
+    "category": "كريبتو",
+    "media": {
+      "image": null,
+      "video": null
+    }
+  },
+  {
+    "id": "CBMi1AFBVV95cUxPbUsxajBFd0pTdnFrTU1ETnRNTFFjRWk0OTFsNjBYQ3ZwQkpWa2I2b0RYRFBOenBnMzhScV93LXlqU0FRY1ZMV1BVTWczc2tDSjJvNEFIdkxxQ21pUzdtYTV6aDN5a3pHb1JWVmZtSTVPQldBeGNPc184R3dFdmptZlByczVIY0s5Z19waEUtNXFwbnJlTEkxUDRTZkVjT0xyUzhZaWZ5VlJwemRRN3E5RnFPUFhSbkJ6el9vaTB4OGZjV3RFaUV5MWhUcjNVVHNCUllHNQ",
+    "title": "Senate confirms SEC and CFTC commissioners as crypto, prediction markets oversight looms - The Block",
+    "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPbUsxajBFd0pTdnFrTU1ETnRNTFFjRWk0OTFsNjBYQ3ZwQkpWa2I2b0RYRFBOenBnMzhScV93LXlqU0FRY1ZMV1BVTWczc2tDSjJvNEFIdkxxQ21pUzdtYTV6aDN5a3pHb1JWVmZtSTVPQldBeGNPc184R3dFdmptZlByczVIY0s5Z19waEUtNXFwbnJlTEkxUDRTZkVjT0xyUzhZaWZ5VlJwemRRN3E5RnFPUFhSbkJ6el9vaTB4OGZjV3RFaUV5MWhUcjNVVHNCUllHNQ?oc=5",
+    "pubDate": "2026-12-20T14:53:00.000Z",
+    "description": "Senate confirms SEC and CFTC commissioners as crypto, prediction markets oversight looms  The Block",
+    "sourceName": "\"crypto\" - Google News",
+    "category": "كريبتو",
+    "media": {
+      "image": null,
+      "video": null
+    }
+  },
+  {
+    "id": "https://www.aljazeera.com/?t=1797659991",
+    "title": "Nine Months of Lies",
+    "link": "https://www.aljazeera.com/video/people-power/2026/12/20/nine-months-of-lies?traffic_source=rss",
+    "pubDate": "2026-12-20T14:51:39.000Z",
+    "description": "Women exploited and parents defrauded. We investigate Georgia’s surrogacy Wild West.",
+    "sourceName": "Al Jazeera",
+    "category": "الاخبار",
+    "media": {
+      "image": null,
+      "video": null
+    }
+  },
+  {
+    "id": "https://www.theguardian.com/uk-news/2026/dec/20/christmas-day-weather-temperature-met-office",
+    "title": "Christmas Day temperatures in UK could hit 15C, says Met Office",
+    "link": "https://www.theguardian.com/uk-news/2026/dec/20/christmas-day-weather-temperature-met-office",
+    "pubDate": "2026-12-20T14:49:43.000Z",
+    "description": "Forecasters rule out white Christmas as they predict one of the warmest on record\nBritain is on track for one of its warmest Christmas Days on record with the Met Office predicting that temperatures could reach 15C.\nA white Christmas has been ruled out by forecasters, who said it would be “exceptionally mild”.\n Continue reading...",
+    "sourceName": "The Guardian World",
+    "category": "الاخبار",
+    "media": {
+      "image": "https://i.guim.co.uk/img/media/a00bd37c1c39b02aa6f46e6991f2e85d4707272f/994_0_6743_5397/master/6743.jpg?width=140&quality=85&auto=format&fit=max&s=3dc04ce3b6bc75e5d393d81cf3981278",
+      "video": null
+    }
+  },
+  {
+    "id": "https://www.investing.com/news/insider-trading-news/biocryst-commercial-chief-sells-47503-in-company-stock-93CH-5097133",
+    "title": "Biocryst commercial chief sells $47,503 in company stock",
+    "link": "https://www.investing.com/news/insider-trading-news/biocryst-commercial-chief-sells-47503-in-company-stock-93CH-5097133",
+    "pubDate": "2026-12-20T14:46:02.000Z",
+    "description": "",
+    "sourceName": "Investing.com",
+    "category": "الاسهم",
+    "media": {
+      "image": null,
+      "video": null
+    }
+  },
+  {
+    "id": "https://www.investing.com/news/insider-trading-news/gartner-executive-claire-herkes-sells-300292-in-company-stock-93CH-5097132",
+    "title": "Gartner executive Claire Herkes sells $300,292 in company stock",
+    "link": "https://www.investing.com/news/insider-trading-news/gartner-executive-claire-herkes-sells-300292-in-company-stock-93CH-5097132",
+    "pubDate": "2026-12-20T14:45:48.000Z",
+    "description": "",
+    "sourceName": "Investing.com",
+    "category": "الاسهم",
+    "media": {
+      "image": null,
+      "video": null
+    }
+  },
+  {
+    "id": "https://www.bbc.co.uk/news/articles/cxnvvyqjeldzo#0",
+    "title": "Fresh strikes on Putin's Crimean Bridge halt rail traffic, Ukraine says",
+    "link": "https://www.bbc.co.uk/news/articles/cxnvvyqjeldzo?at_medium=RSS&at_campaign=rss",
+    "pubDate": "2026-12-20T14:42:11.000Z",
+    "description": "Services across the bridge have been suspended as officials inspect the structure for damage.",
+    "sourceName": "BBC World",
+    "category": "الاخبار",
+    "media": {
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/13db/live/5e29ad90-fc7c-11f1-a601-dfcf3c550564.jpg",
+      "video": null
+    }
+  },
+  {
+    "id": "https://www.businessinsider.com/best-solo-travel-destinations-off-beaten-path-unexpected-felt-safe-2026-12",
+    "title": "I've traveled to more than 50 countries, many of them solo. These are the unexpected destinations I'd visit again and again.",
+    "link": "https://www.businessinsider.com/best-solo-travel-destinations-off-beaten-path-unexpected-felt-safe-2026-12",
+    "pubDate": "2026-12-20T14:40:01.000Z",
+    "description": "I often travel solo. Here are 4 unexpected destinations where I've always felt safe , welcome, and have a great time.",
+    "sourceName": "Business Insider",
+    "category": "الاقتصاد",
+    "media": {
+      "image": "https://i.insider.com/6b2158f74fa8f1b815ac29b3?format=jpeg",
+      "video": null
+    }
+  },
+  {
     "id": "CBMipwFBVV95cUxQWWJaMG4xQlc2S004YjkycjJObVRYWHpnbFBjME9aTldTYi1FLWhodi1wUG5XWTJnQ285WDZLR0tCaXJIYk5JZ1Q1SG9OZ0sxb0g1M09rMFBmaXlTa0M0RFRfRU13ODNHeTFYMWFsenhPR2d1WlF1VUtYQmpORHdHTmIzTC1lX3NDT2lQajNKYVlUSW9pOFQ4eW5fZU9ObzJWb28wakNRVQ",
     "title": "Michael Saylor Hints at Strategy's 8th Straight Bitcoin Buy Before Christmas - Bitcoin News",
     "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQWWJaMG4xQlc2S004YjkycjJObVRYWHpnbFBjME9aTldTYi1FLWhodi1wUG5XWTJnQ285WDZLR0tCaXJIYk5JZ1Q1SG9OZ0sxb0g1M09rMFBmaXlTa0M0RFRfRU13ODNHeTFYMWFsenhPR2d1WlF1VUtYQmpORHdHTmIzTC1lX3NDT2lQajNKYVlUSW9pOFQ4eW5fZU9ObzJWb28wakNRVQ?oc=5",
-    "pubDate": "2026-12-20T14:36:59.000Z",
+    "pubDate": "2026-12-20T14:38:50.000Z",
     "description": "Michael Saylor Hints at Strategy's 8th Straight Bitcoin Buy Before Christmas  Bitcoin News",
     "sourceName": "bitcoin OR blockchain OR cryptocurrency - Google News",
     "category": "كريبتو",
+    "media": {
+      "image": null,
+      "video": null
+    }
+  },
+  {
+    "id": "https://www.bbc.co.uk/news/articles/cq3dd9xlz8x9o#0",
+    "title": "Tens of thousands of Hezbollah supporters stage mass protest in central Beirut",
+    "link": "https://www.bbc.co.uk/news/articles/cq3dd9xlz8x9o?at_medium=RSS&at_campaign=rss",
+    "pubDate": "2026-12-20T14:38:23.000Z",
+    "description": "The protest by the armed group's supporters comes amid the worst confrontation with the Lebanese state in almost two decades.",
+    "sourceName": "BBC World",
+    "category": "الاخبار",
+    "media": {
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b7b1/live/0cedb9d0-fc77-11f1-857b-116d6e26972c.jpg",
+      "video": null
+    }
+  },
+  {
+    "id": "4979254",
+    "title": "Amazon: Getting Ready To Steal Nvidia's Thunder",
+    "link": "https://seekingalpha.com/article/4979254-amazon-getting-ready-to-steal-nvidias-thunder?source=feed_all_articles",
+    "pubDate": "2026-12-20T14:35:00.000Z",
+    "description": "",
+    "sourceName": "Seeking Alpha: Stock Market Analysis",
+    "category": "الاسهم",
+    "media": {
+      "image": null,
+      "video": null
+    }
+  },
+  {
+    "id": "https://www.investing.com/news/insider-trading-news/commercial-bancgroup-chair-buys-nearly-5000-in-common-stock-93CH-5097124",
+    "title": "Commercial Bancgroup chair buys nearly $5,000 in common stock",
+    "link": "https://www.investing.com/news/insider-trading-news/commercial-bancgroup-chair-buys-nearly-5000-in-common-stock-93CH-5097124",
+    "pubDate": "2026-12-20T14:34:54.000Z",
+    "description": "",
+    "sourceName": "Investing.com",
+    "category": "الاسهم",
+    "media": {
+      "image": null,
+      "video": null
+    }
+  },
+  {
+    "id": "CBMiggFBVV95cUxOV2d6WnFlaTBNdGQ3eDRDNmIzSDBNcWxZeW5sZGkwU2c3aUtJZlVmMGhSN0M1YTdUamZaT0ZVRWJKV2dfaEpxcDBUUWR1X1RYZ29GQ1B5VXdJakFZcFlfLU45TG9wZFpNRlgyZEVvSzg4bTJzYUdpaXdWampXa2xoR3FB",
+    "title": "Chainlink reports 14 new integrations across six services and 12 chains - Crypto Briefing",
+    "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOV2d6WnFlaTBNdGQ3eDRDNmIzSDBNcWxZeW5sZGkwU2c3aUtJZlVmMGhSN0M1YTdUamZaT0ZVRWJKV2dfaEpxcDBUUWR1X1RYZ29GQ1B5VXdJakFZcFlfLU45TG9wZFpNRlgyZEVvSzg4bTJzYUdpaXdWampXa2xoR3FB?oc=5",
+    "pubDate": "2026-12-20T14:34:22.000Z",
+    "description": "Chainlink reports 14 new integrations across six services and 12 chains  Crypto Briefing",
+    "sourceName": "\"Chainlink\" - Google News",
+    "category": "كريبتو",
+    "media": {
+      "image": null,
+      "video": null
+    }
+  },
+  {
+    "id": "CBMihAJBVV95cUxPMFVWekFPT1RUamJvdm9ZeGxZWDA0NEMyR0JOUnNEQUJTMHRCdmctaGptQjdjekZoTGxZb2xYSGxMMFJuYWItTVFVRDJ0WVl1Q2pWZlpSYnZDRGxUVzFUN045ZVBJMk9pMzZjZ1Z3Q2JvT1c2TUNTU3p1ZUVuV25nVy01STMxNEZ3R0JKUXlBNDY0dHo1VktsdzFDWDlmZ3g0dVhqd1ZDMzdjMXJKMTNJbjE5WVdfelliQ2dYNWNtanpreWVjWW8tZUFXYmI4YXYwYUpqdDJtdUVmSUVWaWlkU2ZoWXVnZlZpNXVZSFlqLUE5NzFxajFVYnhNLTBCQ2M5Tnlzeg",
+    "title": "Five Months Later, 73% of Stolen Bitcoin Remains Unmoved; Coldcard Attacker Took 1,836.79 BTC From 9,218 Addresses - TradingView",
+    "link": "https://news.google.com/rss/articles/CBMihAJBVV95cUxPMFVWekFPT1RUamJvdm9ZeGxZWDA0NEMyR0JOUnNEQUJTMHRCdmctaGptQjdjekZoTGxZb2xYSGxMMFJuYWItTVFVRDJ0WVl1Q2pWZlpSYnZDRGxUVzFUN045ZVBJMk9pMzZjZ1Z3Q2JvT1c2TUNTU3p1ZUVuV25nVy01STMxNEZ3R0JKUXlBNDY0dHo1VktsdzFDWDlmZ3g0dVhqd1ZDMzdjMXJKMTNJbjE5WVdfelliQ2dYNWNtanpreWVjWW8tZUFXYmI4YXYwYUpqdDJtdUVmSUVWaWlkU2ZoWXVnZlZpNXVZSFlqLUE5NzFxajFVYnhNLTBCQ2M5Tnlzeg?oc=5",
+    "pubDate": "2026-12-20T14:32:58.000Z",
+    "description": "Five Months Later, 73% of Stolen Bitcoin Remains Unmoved; Coldcard Attacker Took 1,836.79 BTC From 9,218 Addresses  TradingView",
+    "sourceName": "bitcoin OR blockchain OR cryptocurrency - Google News",
+    "category": "كريبتو",
+    "media": {
+      "image": null,
+      "video": null
+    }
+  },
+  {
+    "id": "CBMiqAFBVV95cUxQak1mbmluRzQyUWVrSlE5WDhGcnFOaTh5U00wWjlEdWMyMW96VmY2dzR5b2F4eHhGaE90U1hPcTR3T3hrSUlFV0dIT2IyalBhbGYyQXNUaEhFZTNCbTdHZ3JZYnB6dmJ6S1NzdE51ekNnR3FIdDZ4cGtUT3Y2ZlZ2dUYzVDBGaUh4eUFEbm4xNG9jNUliRzg4X0VXbFBDajNnd1Judk9wT3o",
+    "title": "Weekly Summary: EU Sanctions Target Kyrgyzstan’s Crypto Market, Russia Revises Taxes - ForkLog",
+    "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQak1mbmluRzQyUWVrSlE5WDhGcnFOaTh5U00wWjlEdWMyMW96VmY2dzR5b2F4eHhGaE90U1hPcTR3T3hrSUlFV0dIT2IyalBhbGYyQXNUaEhFZTNCbTdHZ3JZYnB6dmJ6S1NzdE51ekNnR3FIdDZ4cGtUT3Y2ZlZ2dUYzVDBGaUh4eUFEbm4xNG9jNUliRzg4X0VXbFBDajNnd1Judk9wT3o?oc=5",
+    "pubDate": "2026-12-20T14:32:52.000Z",
+    "description": "Weekly Summary: EU Sanctions Target Kyrgyzstan’s Crypto Market, Russia Revises Taxes  ForkLog",
+    "sourceName": "\"crypto\" - Google News",
+    "category": "كريبتو",
+    "media": {
+      "image": null,
+      "video": null
+    }
+  },
+  {
+    "id": "https://www.investing.com/news/insider-trading-news/booz-allen-hamilton-officer-sells-49559-in-company-stock-93CH-5097115",
+    "title": "Booz Allen Hamilton officer sells $49,559 in company stock",
+    "link": "https://www.investing.com/news/insider-trading-news/booz-allen-hamilton-officer-sells-49559-in-company-stock-93CH-5097115",
+    "pubDate": "2026-12-20T14:31:13.000Z",
+    "description": "",
+    "sourceName": "Investing.com",
+    "category": "الاسهم",
     "media": {
       "image": null,
       "video": null
@@ -22,6 +607,58 @@
     "category": "الاخبار",
     "media": {
       "image": "https://i.guim.co.uk/img/media/162e6620601acd2ad087a90f27b31c03c147c733/254_0_2368_1894/master/2368.jpg?width=140&quality=85&auto=format&fit=max&s=76d9b2c1b47e1fdcd7657011717a91b6",
+      "video": null
+    }
+  },
+  {
+    "id": "https://www.investing.com/news/insider-trading-news/colony-bankcorp-cfo-buys-8350-in-company-stock-93CH-5097114",
+    "title": "Colony Bankcorp CFO buys $8,350 in company stock",
+    "link": "https://www.investing.com/news/insider-trading-news/colony-bankcorp-cfo-buys-8350-in-company-stock-93CH-5097114",
+    "pubDate": "2026-12-20T14:30:49.000Z",
+    "description": "",
+    "sourceName": "Investing.com",
+    "category": "الاسهم",
+    "media": {
+      "image": null,
+      "video": null
+    }
+  },
+  {
+    "id": "https://www.investing.com/news/insider-trading-news/blend-labs-head-nima-ghamsari-sells-24635-in-company-stock-93CH-5097112",
+    "title": "Blend Labs head Nima Ghamsari sells $24,635 in company stock",
+    "link": "https://www.investing.com/news/insider-trading-news/blend-labs-head-nima-ghamsari-sells-24635-in-company-stock-93CH-5097112",
+    "pubDate": "2026-12-20T14:30:48.000Z",
+    "description": "",
+    "sourceName": "Investing.com",
+    "category": "الاسهم",
+    "media": {
+      "image": null,
+      "video": null
+    }
+  },
+  {
+    "id": "https://www.investing.com/news/insider-trading-news/grindr-legal-chief-zachary-katz-sells-234076-in-stock-93CH-5097113",
+    "title": "Grindr legal chief Zachary Katz sells $234,076 in stock",
+    "link": "https://www.investing.com/news/insider-trading-news/grindr-legal-chief-zachary-katz-sells-234076-in-stock-93CH-5097113",
+    "pubDate": "2026-12-20T14:30:48.000Z",
+    "description": "",
+    "sourceName": "Investing.com",
+    "category": "الاسهم",
+    "media": {
+      "image": null,
+      "video": null
+    }
+  },
+  {
+    "id": "108566458",
+    "title": "Dec. 31 is the deadline to sign up for a bigger federal student loan autopay discount. Here’s how to get it",
+    "link": "https://www.cnbc.com/2026/12/20/federal-student-loan-autopay-interest-rate-discount.html",
+    "pubDate": "2026-12-20T14:30:01.000Z",
+    "description": "Federal student loan borrowers have until Dec. 31 to sign up for autopay and benefit from a temporary 1 percentage point discount on their interest rate.",
+    "sourceName": "Top News & Analysis",
+    "category": "الاخبار",
+    "media": {
+      "image": null,
       "video": null
     }
   },
@@ -65,19 +702,6 @@
     }
   },
   {
-    "id": "https://www.bbc.co.uk/news/articles/cq3dd9xlz8x9o#0",
-    "title": "Tens of thousands of Hezbollah supporters stage mass protest in central Beirut",
-    "link": "https://www.bbc.co.uk/news/articles/cq3dd9xlz8x9o?at_medium=RSS&at_campaign=rss",
-    "pubDate": "2026-12-20T14:24:05.000Z",
-    "description": "In a televised speech, the group's leader, Naim Qassem, called for the expulsion of the US ambassador.",
-    "sourceName": "BBC World",
-    "category": "الاخبار",
-    "media": {
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b7b1/live/0cedb9d0-fc77-11f1-857b-116d6e26972c.jpg",
-      "video": null
-    }
-  },
-  {
     "id": "4979285",
     "title": "This December Rally Has One Major Problem",
     "link": "https://seekingalpha.com/article/4979285-this-december-rally-has-one-major-problem?source=feed_all_articles",
@@ -104,6 +728,19 @@
     }
   },
   {
+    "id": "https://www.investing.com/news/stock-market-news/alphabet-pays-362-million-in-eu-tax-outside-ireland-despite-100-billion-in-european-sales-5097104",
+    "title": "Alphabet pays $362 million in EU tax outside Ireland despite $100 billion in European sales",
+    "link": "https://www.investing.com/news/stock-market-news/alphabet-pays-362-million-in-eu-tax-outside-ireland-despite-100-billion-in-european-sales-5097104",
+    "pubDate": "2026-12-20T14:18:20.000Z",
+    "description": "",
+    "sourceName": "Stock Market News",
+    "category": "الاسهم",
+    "media": {
+      "image": null,
+      "video": null
+    }
+  },
+  {
     "id": "4979283",
     "title": "Japan Just Raised Rates To A 31-Year High, Wall Street Should Be Worried",
     "link": "https://seekingalpha.com/article/4979283-japan-just-raised-rates-to-a-31-year-high-wall-street-should-be-worried?source=feed_all_articles",
@@ -113,6 +750,23 @@
     "category": "الاسهم",
     "media": {
       "image": null,
+      "video": null
+    }
+  },
+  {
+    "id": {
+      "$": {
+        "isPermaLink": "false"
+      }
+    },
+    "title": "Can Bitcoin Hit $50,000 Again? Why the 50% Odds Are Hard to Verify",
+    "link": "https://bitcoinist.com/bitcoin-price-50000-year-end-odds/",
+    "pubDate": "2026-12-20T14:15:06.000Z",
+    "description": "Bitcoin needs a 6.2% rise from Saturday’s close to reach $50,000. The public betting markets leave a question about the odds unanswered.",
+    "sourceName": "Bitcoinist.net",
+    "category": "كريبتو",
+    "media": {
+      "image": "https://bitcoinist.com/wp-content/uploads/2026/12/bitcoin-price-50000-odds-c65130249252-640x360.jpg",
       "video": null
     }
   },
@@ -212,6 +866,19 @@
     }
   },
   {
+    "id": "CBMiW0FVX3lxTE9kNGFWTFJDelFkT0x6Xzl5VXF0dEFCemtHRW1sdnBWZ3BjTGRMb1BJYWY4WHcxZm1mR0lzVFNYTzRMMEw0Ukh0NUtMX3Y0RUFqckNNNFEyZHRUaVk",
+    "title": "In 2026, cryptocurrency theft reached a... - ChainCatcher",
+    "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9kNGFWTFJDelFkT0x6Xzl5VXF0dEFCemtHRW1sdnBWZ3BjTGRMb1BJYWY4WHcxZm1mR0lzVFNYTzRMMEw0Ukh0NUtMX3Y0RUFqckNNNFEyZHRUaVk?oc=5",
+    "pubDate": "2026-12-20T14:10:43.000Z",
+    "description": "In 2026, cryptocurrency theft reached a...  ChainCatcher",
+    "sourceName": "cryptocurrency - Google News",
+    "category": "كريبتو",
+    "media": {
+      "image": null,
+      "video": null
+    }
+  },
+  {
     "id": "https://crypto.news/?p=14494225",
     "title": "Metaplanet postpones ¥55.6B capital vote: What shareholders need to know",
     "link": "https://crypto.news/metaplanet-capital-reduction-vote-delayed-december-30/",
@@ -234,19 +901,6 @@
     "category": "الاخبار",
     "media": {
       "image": "https://i.guim.co.uk/img/media/a8c5f9a904e050f0a8d929a418e62a19a556967d/460_0_2385_1910/master/2385.jpg?width=140&quality=85&auto=format&fit=max&s=91e36bb18d8bb7dfbe97faa9cd412443",
-      "video": null
-    }
-  },
-  {
-    "id": "https://www.theguardian.com/world/live/2026/dec/20/israel-benjamin-netanyahu-protests-gadi-eisenkot-tel-aviv-yair-golan-police-injured-latest-news-updates",
-    "title": "Israel security minister accuses Netanyahu of ‘inciting hatred’ against police amid anti-government protests – latest updates",
-    "link": "https://www.theguardian.com/world/live/2026/dec/20/israel-benjamin-netanyahu-protests-gadi-eisenkot-tel-aviv-yair-golan-police-injured-latest-news-updates",
-    "pubDate": "2026-12-20T14:07:35.000Z",
-    "description": "At least 45 people, including many officers, were injured after a night of protests in Tel Aviv\nWe have video from the streets of Tel Aviv yesterday, where violent protesters wounded a number of police officers.\nPolice responded by deploying water cannon, mounted officers and stun grenades to break up and dispel rioters.\nIbrahim Amash: The resident of Jisr az-Zarqa said his armed attackers beat him, shouted racist slogans and extensively damaged his car, and despite his calls for help, police on",
-    "sourceName": "The Guardian World",
-    "category": "الاخبار",
-    "media": {
-      "image": "https://i.guim.co.uk/img/media/fb1692c1fedc4ae4b626a6b466f224ff30f64ba8/371_0_4299_3440/master/4299.jpg?width=140&quality=85&auto=format&fit=max&s=4781220b8a3d67c2377dbacbc8801520",
       "video": null
     }
   },
@@ -312,6 +966,23 @@
     "category": "كريبتو",
     "media": {
       "image": null,
+      "video": null
+    }
+  },
+  {
+    "id": {
+      "$": {
+        "isPermaLink": "false"
+      }
+    },
+    "title": "Are Memecoins Dead? The Case for a Comeback After an 88% Crash",
+    "link": "https://www.newsbtc.com/meme-coins/are-memecoins-dead/",
+    "pubDate": "2026-12-20T14:01:34.000Z",
+    "description": "The next memecoin season could be huge and still leave your old coins behind. Just look at the eight newcomers that took over Solana in six months.",
+    "sourceName": "NewsBTC",
+    "category": "كريبتو",
+    "media": {
+      "image": "https://www.newsbtc.com/wp-content/uploads/2026/12/memecoin-comeback-e986d1d0177b-750x422.jpg",
       "video": null
     }
   },
@@ -437,19 +1108,6 @@
     }
   },
   {
-    "id": "WP-MKTW-0005395937",
-    "title": "Can stocks pull off a Christmas miracle like we haven’t seen in 18 years?",
-    "link": "https://www.marketwatch.com/story/can-stocks-pull-off-a-christmas-miracle-like-we-havent-seen-in-18-years-a3384e74?mod=mw_rss_topstories",
-    "pubDate": "2026-12-20T14:00:00.000Z",
-    "description": "All investors want for Christmas is to break even in December.",
-    "sourceName": "MarketWatch.com - Top Stories",
-    "category": "الاسهم",
-    "media": {
-      "image": "https://images.mktw.net/im-07525768",
-      "video": null
-    }
-  },
-  {
     "id": "4979286",
     "title": "All I Want For Christmas Is A Few Good REITs",
     "link": "https://seekingalpha.com/article/4979286-all-i-want-for-christmas-is-a-few-good-reits?source=feed_all_articles",
@@ -482,6 +1140,19 @@
     "pubDate": "2026-12-20T14:00:00.000Z",
     "description": "A Crypto Billionaire’s Sudden Death Has Left His Fortune and Company in Limbo  WSJ",
     "sourceName": "\"crypto\" - Google News",
+    "category": "كريبتو",
+    "media": {
+      "image": null,
+      "video": null
+    }
+  },
+  {
+    "id": "CBMi4gFBVV95cUxPTWdfX2R2aC15R1ZwckljWkhwN214WFh0MFFUb2ZCX1pmanBLSE93RmNVNkkxT2tmQWlaUWRuY0UzTmFwWFNlMDdaVGNwRnpDMkl0RFRPS3NEOUhTX0t4Y3hQaUxtN0NYVlVxVWZTM3NYU1A3emY1MVdFb080UnY0ZVZ5cUNPSlB5bTl1TXR5M2RybjlHT3lSRWQtWGZ4Nzh3dk5rZlRqY0FCblgxdTJLeWx0RUpHekdsNVdyVUo1Rjg1QVlZaDNnZmhfSGw2TUhZeTQ4ajMtVmxSbFY0V3MxUGV3",
+    "title": "Jan3 CEO Samson Mow Proposes Stonecover Bitcoin Upgrade Using bc1z and bc1r Addresses - TradingView",
+    "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPTWdfX2R2aC15R1ZwckljWkhwN214WFh0MFFUb2ZCX1pmanBLSE93RmNVNkkxT2tmQWlaUWRuY0UzTmFwWFNlMDdaVGNwRnpDMkl0RFRPS3NEOUhTX0t4Y3hQaUxtN0NYVlVxVWZTM3NYU1A3emY1MVdFb080UnY0ZVZ5cUNPSlB5bTl1TXR5M2RybjlHT3lSRWQtWGZ4Nzh3dk5rZlRqY0FCblgxdTJLeWx0RUpHekdsNVdyVUo1Rjg1QVlZaDNnZmhfSGw2TUhZeTQ4ajMtVmxSbFY0V3MxUGV3?oc=5",
+    "pubDate": "2026-12-20T13:57:13.000Z",
+    "description": "Jan3 CEO Samson Mow Proposes Stonecover Bitcoin Upgrade Using bc1z and bc1r Addresses  TradingView",
+    "sourceName": "bitcoin OR blockchain OR cryptocurrency - Google News",
     "category": "كريبتو",
     "media": {
       "image": null,
@@ -537,6 +1208,23 @@
     "category": "الاسهم",
     "media": {
       "image": null,
+      "video": null
+    }
+  },
+  {
+    "id": {
+      "$": {
+        "isPermaLink": "false"
+      }
+    },
+    "title": "Bitcoin Lost 31% in 3 Days. Then Came the Bank Collapse Warning",
+    "link": "https://bitcoinist.com/bitcoin-bank-collapse-warning/",
+    "pubDate": "2026-12-20T13:45:50.000Z",
+    "description": "Bitcoin had already hit $40,788 when Geoffrey Hinton warned that AI could bring down banks. A $5,000 theft shows where a US bank account still has an edge.",
+    "sourceName": "Bitcoinist.net",
+    "category": "كريبتو",
+    "media": {
+      "image": "https://bitcoinist.com/wp-content/uploads/2026/12/bitcoin-bank-collapse-fd9c43174b54-640x360.jpg",
       "video": null
     }
   },
@@ -805,19 +1493,6 @@
     }
   },
   {
-    "id": "https://www.bbc.com/arabic/articles/c30rrwgk4yweo#0",
-    "title": "استهداف محطة غاز في جدة، والتحالف يتوعد بـ\"الرد الحازم\"",
-    "link": "https://www.bbc.com/arabic/articles/c30rrwgk4yweo?at_medium=RSS&at_campaign=rss",
-    "pubDate": "2026-12-20T13:29:14.000Z",
-    "description": "استهداف محطة للغاز في مدينة جدة السعودية، بعد ساعات من تحذيرات أطلقتها جماعة الحوثي، والتحالف العسكري الذي تقوده المملكة يتوعد بالرد بحزم على \"الهجمات الممنهجة ضد المدنيين والمنشآت المدنية\".",
-    "sourceName": "BBC عربي",
-    "category": "الاخبار",
-    "media": {
-      "image": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/2337/live/5a135110-fc73-11f1-a601-dfcf3c550564.jpg",
-      "video": null
-    }
-  },
-  {
     "id": "108575188",
     "title": "Iran-backed Houthis strike Jeddah gas company, Saudi-led coalition says",
     "link": "https://www.cnbc.com/2026/12/20/houthis-strike-saudi-gas-company.html",
@@ -838,6 +1513,19 @@
     "description": "Follow updates, with live buildup and team news coverage from our text commentary stream as Bruno Fernandes headlines.",
     "sourceName": "Al Jazeera",
     "category": "الاخبار",
+    "media": {
+      "image": null,
+      "video": null
+    }
+  },
+  {
+    "id": "CBMi3AFBVV95cUxNZmZYR1dyZ1d1Z3RlZGQtd29EMVNxLWpuaENZSE4wUEJUOWtvUnFGeWppX0xkeHRtNTV4dk1EVXpJNDJJMFdnSWlEWGRnNkc3TDBqaE1XUEw0TU9ucWM1Mm1uLXZXTVhSLVdIajRMaGkzUmNVOUxxcHl5WW5lOEFFdjh5SHNFcHRwZU9IRExTRl9ob01YdHBicDl0RG80YXVHQUVuUkdqbl9KWjdDU216VVJJWno0bmh3RDdsWnpTRFNTQ19QOTMtLVVHZTVUMmdlazFjMkxSbmZsa09T",
+    "title": "Peter Schiff Says Bitcoin Below $15,500 Would Break Historical Bear-Market Pattern - TradingView",
+    "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNZmZYR1dyZ1d1Z3RlZGQtd29EMVNxLWpuaENZSE4wUEJUOWtvUnFGeWppX0xkeHRtNTV4dk1EVXpJNDJJMFdnSWlEWGRnNkc3TDBqaE1XUEw0TU9ucWM1Mm1uLXZXTVhSLVdIajRMaGkzUmNVOUxxcHl5WW5lOEFFdjh5SHNFcHRwZU9IRExTRl9ob01YdHBicDl0RG80YXVHQUVuUkdqbl9KWjdDU216VVJJWno0bmh3RDdsWnpTRFNTQ19QOTMtLVVHZTVUMmdlazFjMkxSbmZsa09T?oc=5",
+    "pubDate": "2026-12-20T13:20:06.000Z",
+    "description": "Peter Schiff Says Bitcoin Below $15,500 Would Break Historical Bear-Market Pattern  TradingView",
+    "sourceName": "bitcoin OR blockchain OR cryptocurrency - Google News",
+    "category": "كريبتو",
     "media": {
       "image": null,
       "video": null
@@ -1235,11 +1923,24 @@
   },
   {
     "id": "https://www.livebitcoinnews.com/mastercoin-ico-exodus-address-4740-btc/",
-    "title": "J.R. Willett Pulled 4,740 BTC Into One Address. Only He Held the Key.",
+    "title": "Mastercoin Ran the World’s First ICO and Raised 4,740 BTC. One Man Held the Key.",
     "link": "https://www.livebitcoinnews.com/mastercoin-ico-exodus-address-4740-btc/",
     "pubDate": "2026-12-20T12:59:07.000Z",
-    "description": "J.R. Willett posted one Bitcoin address on a public forum. He told strangers that coins sent there would buy a currency that existed only as a written spec. No contract held the money, and no program issued the tokens. That sale became the Mastercoin ICO. He called the address the Exodus Address. Buyers sent it […]\nThe post J.R. Willett Pulled 4,740 BTC Into One Address. Only He Held the Key. appeared first on Live Bitcoin News.",
+    "description": "J.R. Willett posted one Bitcoin address on a public forum. He told strangers that coins sent there would buy a currency that existed only as a written spec. No contract held the money, and no program issued the tokens. That sale became the Mastercoin ICO. He called the address the Exodus Address. Buyers sent it […]\nThe post Mastercoin Ran the World’s First ICO and Raised 4,740 BTC. One Man Held the Key. appeared first on Live Bitcoin News.",
     "sourceName": "Bitcoin Network, News, Charts, Guides & Analysis",
+    "category": "كريبتو",
+    "media": {
+      "image": null,
+      "video": null
+    }
+  },
+  {
+    "id": "CBMizgFBVV95cUxORjY2b0c4amZESHNoS1NXblFZNnN3RWdRSHl0Q1BuQS1mcFRoZ0RDemhmWU1HakhOWU14UDcxMTNidE05WkpuYnNteXo1bW1KdUZZY1Rxb3hFbEU1UFY1WWxpSVRRQ0I0b2hyWHlhdnRVeDdyQlpGLUVaRmhDRVkyUlFiWkNleVBsdWkySFZOd2tyaUxjbzdGVGRSaEo0bHB5dVdCTFpycF9Zb0JjeXFQRXdqWlg0bDBqR1dEdWpqX1I2SE1BbnR0STl0SW1Fdw",
+    "title": "Michael Saylor’s Bitcoin Tracker Post May Signal Strategy BTC Purchase - TradingView",
+    "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxORjY2b0c4amZESHNoS1NXblFZNnN3RWdRSHl0Q1BuQS1mcFRoZ0RDemhmWU1HakhOWU14UDcxMTNidE05WkpuYnNteXo1bW1KdUZZY1Rxb3hFbEU1UFY1WWxpSVRRQ0I0b2hyWHlhdnRVeDdyQlpGLUVaRmhDRVkyUlFiWkNleVBsdWkySFZOd2tyaUxjbzdGVGRSaEo0bHB5dVdCTFpycF9Zb0JjeXFQRXdqWlg0bDBqR1dEdWpqX1I2SE1BbnR0STl0SW1Fdw?oc=5",
+    "pubDate": "2026-12-20T12:58:53.000Z",
+    "description": "Michael Saylor’s Bitcoin Tracker Post May Signal Strategy BTC Purchase  TradingView",
+    "sourceName": "bitcoin OR blockchain OR cryptocurrency - Google News",
     "category": "كريبتو",
     "media": {
       "image": null,
@@ -2002,6 +2703,19 @@
   },
   {
     "id": "https://www.bbc.co.uk/news/articles/cw144zz42exeo#0",
+    "title": "Jordan executes three men over deadly church shooting",
+    "link": "https://www.bbc.co.uk/news/articles/cw144zz42exeo?at_medium=RSS&at_campaign=rss",
+    "pubDate": "2026-12-20T11:32:25.000Z",
+    "description": "They were executed alongside six others in what is the country's biggest mass execution in nearly a decade.",
+    "sourceName": "BBC World",
+    "category": "الاخبار",
+    "media": {
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/8316/live/0ba106a0-fc58-11f1-857b-116d6e26972c.jpg",
+      "video": null
+    }
+  },
+  {
+    "id": "https://www.bbc.co.uk/news/articles/cw144zz42exeo#1",
     "title": "Jordan executes three men over deadly church shooting",
     "link": "https://www.bbc.co.uk/news/articles/cw144zz42exeo?at_medium=RSS&at_campaign=rss",
     "pubDate": "2026-12-20T11:32:25.000Z",
@@ -3403,6 +4117,23 @@
     }
   },
   {
+    "id": {
+      "$": {
+        "isPermaLink": "false"
+      }
+    },
+    "title": "Bitcoin Long Term Holders Move 1.84 Million BTC, the Most Since 2020",
+    "link": "https://www.newsbtc.com/bitcoin-news/bitcoin-long-term-holders-1-84-million-btc/",
+    "pubDate": "2026-12-20T09:17:55.000Z",
+    "description": "Bitcoin coins untouched for more than six months moved in record volume since 2020. Wallet migration and exchange flows complicate the selling story.",
+    "sourceName": "NewsBTC",
+    "category": "كريبتو",
+    "media": {
+      "image": "https://www.newsbtc.com/wp-content/uploads/2026/12/bitcoin-long-term-holder-transfers-featured-27476194f870-750x422.jpg",
+      "video": null
+    }
+  },
+  {
     "id": "https://www.investing.com/news/insider-trading-news/mario-gabelli-sells-58000-in-bancroft-fund-shares-93CH-5096940",
     "title": "Mario Gabelli sells $58,000 in Bancroft Fund shares",
     "link": "https://www.investing.com/news/insider-trading-news/mario-gabelli-sells-58000-in-bancroft-fund-shares-93CH-5096940",
@@ -3425,6 +4156,23 @@
     "category": "الاخبار",
     "media": {
       "image": null,
+      "video": null
+    }
+  },
+  {
+    "id": {
+      "$": {
+        "isPermaLink": "false"
+      }
+    },
+    "title": "Tornado Cash’s $118 Million Exodus Leaves $368 Million Exposed",
+    "link": "https://bitcoinist.com/tornado-cash-bn254-118-million-outflows/",
+    "pubDate": "2026-12-20T09:08:38.000Z",
+    "description": "Nearly $118 million more has left Tornado Cash than entered it since the Ethereum Foundation's BN254 warning. Most of the roughly $368 million left in its contracts is Ethereum.",
+    "sourceName": "Bitcoinist.net",
+    "category": "كريبتو",
+    "media": {
+      "image": "https://bitcoinist.com/wp-content/uploads/2026/12/tornado-cash-bn254-security-featured-42460a2012b1-640x360.jpg",
       "video": null
     }
   },
@@ -4629,6 +5377,23 @@
     }
   },
   {
+    "id": {
+      "$": {
+        "isPermaLink": "false"
+      }
+    },
+    "title": "BNB Price Is More Tied to Binance Flows Than at Any Point Since 2019",
+    "link": "https://www.newsbtc.com/altcoin-news/bnb-price-binance-flows/",
+    "pubDate": "2026-12-20T07:00:44.000Z",
+    "description": "BNB’s link with Binance flows reached a record 0.81 on December 18. Exchange flows remain negative even though Binance’s tracked Bitcoin holdings are close to their peak.",
+    "sourceName": "NewsBTC",
+    "category": "كريبتو",
+    "media": {
+      "image": "https://www.newsbtc.com/wp-content/uploads/2026/12/bnb-binance-exchange-flows-featured-1d041878f0e9-750x422.jpg",
+      "video": null
+    }
+  },
+  {
     "id": "https://www.theguardian.com/uk-news/2026/dec/20/rail-passengers-delay-repay-inconsistencies",
     "title": "‘I find it bizarre’: rail passengers frustrated by delay repay inconsistencies",
     "link": "https://www.theguardian.com/uk-news/2026/dec/20/rail-passengers-delay-repay-inconsistencies",
@@ -4742,6 +5507,23 @@
     "category": "كريبتو",
     "media": {
       "image": "https://cryptopotato.com/wp-content/uploads/2025/09/Bitcoin_Network.jpg",
+      "video": null
+    }
+  },
+  {
+    "id": {
+      "$": {
+        "isPermaLink": "false"
+      }
+    },
+    "title": "Bitcoin’s 7% Rebound Has a Problem: Binance Futures Are Going Quiet",
+    "link": "https://bitcoinist.com/bitcoin-futures-binance-momentum/",
+    "pubDate": "2026-12-20T06:53:00.000Z",
+    "description": "Bitcoin futures trading on Binance weakened even as spot prices rose. Open interest and declining daily turnover offer a closer look at what is behind the latest rebound.",
+    "sourceName": "Bitcoinist.net",
+    "category": "كريبتو",
+    "media": {
+      "image": "https://bitcoinist.com/wp-content/uploads/2026/12/bitcoin-futures-binance-momentum-featured-4e6470c8c906-640x360.jpg",
       "video": null
     }
   },
@@ -5096,6 +5878,23 @@
     }
   },
   {
+    "id": {
+      "$": {
+        "isPermaLink": "false"
+      }
+    },
+    "title": "Bithumb’s XRP Reserves Drop by 190 Million in Just 59 Days",
+    "link": "https://www.newsbtc.com/altcoin-news/bithumb-xrp-reserves-190-million/",
+    "pubDate": "2026-12-20T06:34:21.000Z",
+    "description": "Bithumb’s XRP balance is back near its October 2025 level. Fresh exchange wallet data shows that the fall is concentrated on Bithumb rather than occurring equally across South Korea’s largest exchanges.",
+    "sourceName": "NewsBTC",
+    "category": "كريبتو",
+    "media": {
+      "image": "https://www.newsbtc.com/wp-content/uploads/2026/12/bithumb-xrp-reserves-featured-6d2ce335a00a-750x422.jpg",
+      "video": null
+    }
+  },
+  {
     "id": "https://cryptonomist.ch/2026/12/20/prezzo-di-solana-momentum-migliora-trend-resta-ribassista-20-dicembre-2026/",
     "title": "Prezzo di Solana: il momentum migliora, ma il trend resta ribassista",
     "link": "https://cryptonomist.ch/2026/12/20/prezzo-di-solana-momentum-migliora-trend-resta-ribassista-20-dicembre-2026/",
@@ -5209,6 +6008,23 @@
     "category": "كريبتو",
     "media": {
       "image": null,
+      "video": null
+    }
+  },
+  {
+    "id": {
+      "$": {
+        "isPermaLink": "false"
+      }
+    },
+    "title": "Bitcoin Exchange Outflows: Just 10 Transfers Moved 63,288 BTC",
+    "link": "https://bitcoinist.com/bitcoin-exchange-outflows-63288-btc/",
+    "pubDate": "2026-12-20T06:28:08.000Z",
+    "description": "Bitcoin exchange withdrawals reached 105,730 BTC on December 17, with the ten biggest transfers accounting for nearly 60%. The split changes how the net outflow should be interpreted.",
+    "sourceName": "Bitcoinist.net",
+    "category": "كريبتو",
+    "media": {
+      "image": "https://bitcoinist.com/wp-content/uploads/2026/12/bitcoin-exchange-outflows-featured-16063188fc0d-640x360.jpg",
       "video": null
     }
   },
@@ -5696,6 +6512,23 @@
     "category": "كريبتو",
     "media": {
       "image": null,
+      "video": null
+    }
+  },
+  {
+    "id": {
+      "$": {
+        "isPermaLink": "false"
+      }
+    },
+    "title": "XRP price prediction 2026-2032: Will XRP reach $5?",
+    "link": "https://www.cryptopolitan.com/xrp-price-prediction/",
+    "pubDate": "2026-12-20T05:46:00.000Z",
+    "description": "Key takeaways: The XRP price prediction suggests that the coin’s price will rise to $1.32 by the end of 2026. The growing adoption rate of the XRP Ledger Protocol could push XRP to an average price of $3.43, with a possible maximum trading value of $3.77 in 2028. In 2032, the target price for XRP...",
+    "sourceName": "Cryptopolitan",
+    "category": "كريبتو",
+    "media": {
+      "image": "https://www.cryptopolitan.com/wp-content/uploads/2026/04/XRP-3.webp",
       "video": null
     }
   },
@@ -10096,7 +10929,7 @@
     "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOS2NORWJjN0JrNkhkRmNzdmYyaWxsekliS0tZa1YzeDNILWlmVGZ0Ry11SkkwaDI4N2VhMGZPeW9EYkdjNWl3eDlNYWY2cTlPbE5wbnJqWWNUeWNfNklwaVNFUjZPR3NvQ0owUXFDdmRyQmwtVkxWTjNjS0tENlRYT0RMeHR5bmthZmRXV0dnTUo1OVlNR3Q2MmNvNnRaWTlPa25OeXRudENucXBSclpCUnpKNnpEQmt4eThzMkpZUnFVZTY3Smc?oc=5",
     "pubDate": "2026-12-19T18:46:00.000Z",
     "description": "Store clerk credited with halting cryptocurrency fraud: Westlake Police Blotter  Cleveland.com",
-    "sourceName": "bitcoin OR blockchain OR cryptocurrency - Google News",
+    "sourceName": "cryptocurrency - Google News",
     "category": "كريبتو",
     "media": {
       "image": null,
@@ -12059,6 +12892,19 @@
     "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNTHNYb3pUS196QWo3Q3dXRlhJTFBIZWRBaGN6QS1zMGhuUDA5UmNNMGVQZnUyRTNxMVo3dFhtUmlKZllucFNTRU5HZzBXOTdWWnp0cXZnLTZLOFlZSnRHd0tReW9RLXVodEFNVFFyQmh2WWF6TVd1REphcjYwRVZCRjEyOWpScjg3alFjdWI2amIxMUcyN1REeU1raUJmRkU5VE1CcXZUalo4T01QYm44U0ROXzBkMHhOWW5nYXg5ZnZQbUhFTW5z?oc=5",
     "pubDate": "2026-12-19T15:30:05.000Z",
     "description": "Bitcoin ETF Forecast: How Much Could Spot Bitcoin ETFs Hold by 2030?  Benzinga",
+    "sourceName": "bitcoin OR blockchain OR cryptocurrency - Google News",
+    "category": "كريبتو",
+    "media": {
+      "image": null,
+      "video": null
+    }
+  },
+  {
+    "id": "CBMinAFBVV95cUxPYk1ZY3hzaFdIWkk5M0xrVDFiamM4ZjlwNWhXUFhYTTZMczNoengzd0VmMkxqV25hNy1mMWVadXQ3d1RRUG9McktaMzA0UjZPN1JZcjRuMUU5Rkowa2R3T3FIVUVHY2VRNllWeGR3Slh1OVJ5WXl0VnpNNjJZVmg3Rm1va1BsQUJBaEg0b19yb0Z6bkpDVTVLZlBIdWk",
+    "title": "Bitcoin ETF Forecast: How Much Could Spot Bitcoin ETFs Hold by 2030? - Yahoo Finance",
+    "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPYk1ZY3hzaFdIWkk5M0xrVDFiamM4ZjlwNWhXUFhYTTZMczNoengzd0VmMkxqV25hNy1mMWVadXQ3d1RRUG9McktaMzA0UjZPN1JZcjRuMUU5Rkowa2R3T3FIVUVHY2VRNllWeGR3Slh1OVJ5WXl0VnpNNjJZVmg3Rm1va1BsQUJBaEg0b19yb0Z6bkpDVTVLZlBIdWk?oc=5",
+    "pubDate": "2026-12-19T15:30:05.000Z",
+    "description": "Bitcoin ETF Forecast: How Much Could Spot Bitcoin ETFs Hold by 2030?  Yahoo Finance",
     "sourceName": "bitcoin OR blockchain OR cryptocurrency - Google News",
     "category": "كريبتو",
     "media": {
@@ -18912,812 +19758,6 @@
     "description": "FBI ties fake startup CITA Lab to record $6.3B Binance crypto heist  Dealroom",
     "sourceName": "\"crypto\" - Google News",
     "category": "كريبتو",
-    "media": {
-      "image": null,
-      "video": null
-    }
-  },
-  {
-    "id": "https://www.investing.com/news/insider-trading-news/topline-capital-buys-116-million-in-zevia-pbc-stock-93CH-5096239",
-    "title": "Topline Capital buys $1.16 million in Zevia PBC stock",
-    "link": "https://www.investing.com/news/insider-trading-news/topline-capital-buys-116-million-in-zevia-pbc-stock-93CH-5096239",
-    "pubDate": "2026-12-19T05:30:59.000Z",
-    "description": "",
-    "sourceName": "Investing.com",
-    "category": "الاسهم",
-    "media": {
-      "image": null,
-      "video": null
-    }
-  },
-  {
-    "id": "https://www.investing.com/news/insider-trading-news/ebay-officer-cornelius-boone-sells-553583-in-company-stock-93CH-5096238",
-    "title": "eBay officer Cornelius Boone sells $553,583 in company stock",
-    "link": "https://www.investing.com/news/insider-trading-news/ebay-officer-cornelius-boone-sells-553583-in-company-stock-93CH-5096238",
-    "pubDate": "2026-12-19T05:30:56.000Z",
-    "description": "",
-    "sourceName": "Investing.com",
-    "category": "الاسهم",
-    "media": {
-      "image": null,
-      "video": null
-    }
-  },
-  {
-    "id": "https://www.investing.com/news/economic-indicators/trump-threatens-to-pull-troops-from-south-korea-unless-seoul-pays-more-5095733",
-    "title": "Trump presses South Korea on trade gap, troop costs at summit",
-    "link": "https://www.investing.com/news/economic-indicators/trump-threatens-to-pull-troops-from-south-korea-unless-seoul-pays-more-5095733",
-    "pubDate": "2026-12-19T05:30:19.000Z",
-    "description": "",
-    "sourceName": "Investing.com",
-    "category": "الاسهم",
-    "media": {
-      "image": null,
-      "video": null
-    }
-  },
-  {
-    "id": "4979125",
-    "title": "Philadelphia Fed Manufacturing Index Reveals Slower Growth In December",
-    "link": "https://seekingalpha.com/article/4979125-philadelphia-fed-manufacturing-index-reveals-slower-growth-in-december?source=feed_all_articles",
-    "pubDate": "2026-12-19T05:30:00.000Z",
-    "description": "",
-    "sourceName": "Seeking Alpha: Stock Market Analysis",
-    "category": "الاسهم",
-    "media": {
-      "image": null,
-      "video": null
-    }
-  },
-  {
-    "id": "4979135",
-    "title": "Real Retail Sales Hold At Highs, Industrial Capacity Rises",
-    "link": "https://seekingalpha.com/article/4979135-real-retail-sales-hold-at-highs-industrial-capacity-rises?source=feed_all_articles",
-    "pubDate": "2026-12-19T05:30:00.000Z",
-    "description": "",
-    "sourceName": "Seeking Alpha: Stock Market Analysis",
-    "category": "الاسهم",
-    "media": {
-      "image": null,
-      "video": null
-    }
-  },
-  {
-    "id": "4979144",
-    "title": "3 Big Questions Shaping Global Markets In 2027",
-    "link": "https://seekingalpha.com/article/4979144-3-big-questions-shaping-global-markets-in-2027?source=feed_all_articles",
-    "pubDate": "2026-12-19T05:30:00.000Z",
-    "description": "",
-    "sourceName": "Seeking Alpha: Stock Market Analysis",
-    "category": "الاسهم",
-    "media": {
-      "image": null,
-      "video": null
-    }
-  },
-  {
-    "id": "4979148",
-    "title": "Sensible Investors, Wobbly Markets",
-    "link": "https://seekingalpha.com/article/4979148-sensible-investors-wobbly-markets?source=feed_all_articles",
-    "pubDate": "2026-12-19T05:30:00.000Z",
-    "description": "",
-    "sourceName": "Seeking Alpha: Stock Market Analysis",
-    "category": "الاسهم",
-    "media": {
-      "image": null,
-      "video": null
-    }
-  },
-  {
-    "id": "f7efdfe1-b462-5fb0-bd36-8c8f01084c73",
-    "title": "Bitcoin’s ‘Waystone’ quantum plan drops Tripwire, old BTC wallets move $92 million, and more",
-    "link": "https://www.theblock.co/newsletters/the-daily/2026-12-19-bitcoin-waystone-quantum-plan-drops-tripwireold-btc-wallets-move-92-million-more-crypto-news-456197",
-    "pubDate": "2026-12-19T05:30:00.000Z",
-    "description": "In today's newsletter, Bitcoin developers revise quantum upgrade proposal after community pushback; dormant bitcoin addresses move $92 million after more than a decade; and more.",
-    "sourceName": "The Block",
-    "category": "كريبتو",
-    "media": {
-      "image": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/GettyImages-1072465152-1.jpg",
-      "video": null
-    }
-  },
-  {
-    "id": "https://news.bitcoin.com/?p=879458",
-    "title": "Coinbase Unveils AI Agent Plan for Nearly Every App Function",
-    "link": "https://news.bitcoin.com/exchanges/coinbase-unveils-ai-agent-plan-for-nearly-every-app-function/",
-    "pubDate": "2026-12-19T05:30:00.000Z",
-    "description": "Coinbase is designing its financial account so users can do nearly everything in the app through an AI agent. The strategy covers individuals and institutions and includes a way for agents to open their own accounts.",
-    "sourceName": "Bitcoin News",
-    "category": "كريبتو",
-    "media": {
-      "image": "https://static.news.bitcoin.com/coinbase%201.webp",
-      "video": null
-    }
-  },
-  {
-    "id": "CBMi7AFBVV95cUxQSnpIa19OdFJqREFSU0szNGNoZUF2ZGZSV041LTZoNW1lZzBWc2t2ZDRhenNJY1FjZFI5MWdxYWNtYWZMUE9TTWdQMWRrbGJfZ1dmWnZ4NWNEWUhtX0FTTlBaSDdYaGdlQzd5c1MtcjFXVl9tcnBDZnpsa19WQVhkT3U3TTRiSWJrSkxJeWRWU2QzWnlGU1NJV2NTWjF0MUkyZDBxa3FqWERYS3Rzb3J3Q1BYTEZQOV82ZTFCMFRUZ2YxX2ZkYXhsUVRwdldrRFlVRFluUExUT2NhaUFtZ05fQ3FuWUQ4dVphRWNMOA",
-    "title": "Bitcoin's 'Waystone' quantum plan drops Tripwire, old BTC wallets move $92 million, and more - The Block",
-    "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxQSnpIa19OdFJqREFSU0szNGNoZUF2ZGZSV041LTZoNW1lZzBWc2t2ZDRhenNJY1FjZFI5MWdxYWNtYWZMUE9TTWdQMWRrbGJfZ1dmWnZ4NWNEWUhtX0FTTlBaSDdYaGdlQzd5c1MtcjFXVl9tcnBDZnpsa19WQVhkT3U3TTRiSWJrSkxJeWRWU2QzWnlGU1NJV2NTWjF0MUkyZDBxa3FqWERYS3Rzb3J3Q1BYTEZQOV82ZTFCMFRUZ2YxX2ZkYXhsUVRwdldrRFlVRFluUExUT2NhaUFtZ05fQ3FuWUQ4dVphRWNMOA?oc=5",
-    "pubDate": "2026-12-19T05:30:00.000Z",
-    "description": "Bitcoin's 'Waystone' quantum plan drops Tripwire, old BTC wallets move $92 million, and more  The Block",
-    "sourceName": "bitcoin OR blockchain OR cryptocurrency - Google News",
-    "category": "كريبتو",
-    "media": {
-      "image": null,
-      "video": null
-    }
-  },
-  {
-    "id": "4979149",
-    "title": "Higher High For Semis; Mega-Caps Remain Scattered",
-    "link": "https://seekingalpha.com/article/4979149-higher-high-for-semis-mega-caps-remain-scattered?source=feed_all_articles",
-    "pubDate": "2026-12-19T05:25:00.000Z",
-    "description": "",
-    "sourceName": "Seeking Alpha: Stock Market Analysis",
-    "category": "الاسهم",
-    "media": {
-      "image": null,
-      "video": null
-    }
-  },
-  {
-    "id": "https://www.investing.com/news/stock-market-news/anthropic-expands-claude-safeguards-to-block-pretraining-research-5096077",
-    "title": "Anthropic expands Claude safeguards on AI research",
-    "link": "https://www.investing.com/news/stock-market-news/anthropic-expands-claude-safeguards-to-block-pretraining-research-5096077",
-    "pubDate": "2026-12-19T05:24:20.000Z",
-    "description": "",
-    "sourceName": "Stock Market News",
-    "category": "الاسهم",
-    "media": {
-      "image": null,
-      "video": null
-    }
-  },
-  {
-    "id": "https://www.aljazeera.com/?t=1797408951",
-    "title": "‘Shielding families from collapse’: Yemeni women take on low-paid jobs",
-    "link": "https://www.aljazeera.com/economy/2026/12/19/shielding-families-from-collapse-yemeni-women-take-on-low-paid-jobs?traffic_source=rss",
-    "pubDate": "2026-12-19T05:22:54.000Z",
-    "description": "As wartime prices rise and the economy severely contracts, women are increasingly burdened.",
-    "sourceName": "Al Jazeera",
-    "category": "الاخبار",
-    "media": {
-      "image": null,
-      "video": null
-    }
-  },
-  {
-    "id": "https://cryptopotato.com/?p=1456632",
-    "title": "Longer and Still Painful: Why XRP’s 518-Day Bear Market May Not Be Over Yet",
-    "link": "https://cryptopotato.com/longer-and-still-painful-why-xrps-518-day-bear-market-may-not-be-over-yet/",
-    "pubDate": "2026-12-19T05:20:30.000Z",
-    "description": "The bear market now is slightly shallower, but the upcoming weeks could be key.",
-    "sourceName": "CryptoPotato",
-    "category": "كريبتو",
-    "media": {
-      "image": "https://cryptopotato.com/wp-content/uploads/2025/04/XRP_CB-7.jpg",
-      "video": null
-    }
-  },
-  {
-    "id": "https://www.aljazeera.com/?t=1797657451",
-    "title": "Hegseth casts himself apart from ‘boring’ conservatives",
-    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/19/hegseth-casts-himself-apart-from-boring-conservatives?traffic_source=rss",
-    "pubDate": "2026-12-19T05:20:28.000Z",
-    "description": "US Defense Secretary Pete Hegseth delivered a campaign-style speech at Turning Point USA’s AmericaFest.",
-    "sourceName": "Al Jazeera",
-    "category": "الاخبار",
-    "media": {
-      "image": null,
-      "video": null
-    }
-  },
-  {
-    "id": "CBMi1gFBVV95cUxPU0oyR2pac3dqUFhoUmFPa21Id3JMdGNJRkRYZ2ZyeGpDaHEzY1NhZTU4SzNrMV9NaktVMXR3bnNfRnhKZmVReXVJTjRmTllOZ0h5QnczSmQ2Q0YxMmVBM1hkdThNcEtwclpBMjlXVVF6TTNia1JHS0ROMWxNRmhtWlJUZ2w0OFNBcmFCeHcxZl9Hdm9yWWdKa2ZPVnNjR1k1UnNpcUNBWDRUcWpKWUxZZVFFcDRXdTRHQjZxYUNHUlk0NjFJcmU5ajRlaVRFNEhzY0VSTEhn",
-    "title": "Bitcoin Spot ETFs End Six-Day Outflow Streak With $12.5518 Million Net Inflow - TradingView",
-    "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPU0oyR2pac3dqUFhoUmFPa21Id3JMdGNJRkRYZ2ZyeGpDaHEzY1NhZTU4SzNrMV9NaktVMXR3bnNfRnhKZmVReXVJTjRmTllOZ0h5QnczSmQ2Q0YxMmVBM1hkdThNcEtwclpBMjlXVVF6TTNia1JHS0ROMWxNRmhtWlJUZ2w0OFNBcmFCeHcxZl9Hdm9yWWdKa2ZPVnNjR1k1UnNpcUNBWDRUcWpKWUxZZVFFcDRXdTRHQjZxYUNHUlk0NjFJcmU5ajRlaVRFNEhzY0VSTEhn?oc=5",
-    "pubDate": "2026-12-19T05:19:00.000Z",
-    "description": "Bitcoin Spot ETFs End Six-Day Outflow Streak With $12.5518 Million Net Inflow  TradingView",
-    "sourceName": "bitcoin OR blockchain OR cryptocurrency - Google News",
-    "category": "كريبتو",
-    "media": {
-      "image": null,
-      "video": null
-    }
-  },
-  {
-    "id": "https://www.bbc.co.uk/news/articles/cvglrr7804rro#0",
-    "title": "Ukraine strikes Russian bridge to Crimea, Russia says",
-    "link": "https://www.bbc.co.uk/news/articles/cvglrr7804rro?at_medium=RSS&at_campaign=rss",
-    "pubDate": "2026-12-19T05:13:33.000Z",
-    "description": "Train services were temporarily suspended, Russia's transport ministry said, but the extent of the damage is unclear.",
-    "sourceName": "BBC World",
-    "category": "الاخبار",
-    "media": {
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1aa6/live/9d822fb0-fab7-11f1-911a-e113cdce18ed.jpg",
-      "video": null
-    }
-  },
-  {
-    "id": "https://www.bbc.co.uk/news/articles/cvglrr7804rro#1",
-    "title": "Ukraine strikes Russian bridge to Crimea, Russia says",
-    "link": "https://www.bbc.co.uk/news/articles/cvglrr7804rro?at_medium=RSS&at_campaign=rss",
-    "pubDate": "2026-12-19T05:13:33.000Z",
-    "description": "Train services were temporarily suspended, Russia's transport ministry said, but the extent of the damage is unclear.",
-    "sourceName": "BBC World",
-    "category": "الاخبار",
-    "media": {
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1aa6/live/9d822fb0-fab7-11f1-911a-e113cdce18ed.jpg",
-      "video": null
-    }
-  },
-  {
-    "id": "CBMiV0FVX3lxTE5HRWd5YWZHekl5Und2Z2RuTFNJV3JaY3FoTGU5RTYwRmJ5TEdZWnhrUU8xcEwyUnZ4bkI0eklib1g3YU93YWxDYnRLYUNwZnFDbUg3LU05cw",
-    "title": "Backpack Touts Stock Transfers for Crypto Margin - Cryptonews.net",
-    "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5HRWd5YWZHekl5Und2Z2RuTFNJV3JaY3FoTGU5RTYwRmJ5TEdZWnhrUU8xcEwyUnZ4bkI0eklib1g3YU93YWxDYnRLYUNwZnFDbUg3LU05cw?oc=5",
-    "pubDate": "2026-12-19T05:12:51.000Z",
-    "description": "Backpack Touts Stock Transfers for Crypto Margin  Cryptonews.net",
-    "sourceName": "\"crypto\" - Google News",
-    "category": "كريبتو",
-    "media": {
-      "image": null,
-      "video": null
-    }
-  },
-  {
-    "id": "4979147",
-    "title": "The Big Four Recession Indicators: Real Retail Sales",
-    "link": "https://seekingalpha.com/article/4979147-big-four-recession-indicators-real-retail-sales?source=feed_all_articles",
-    "pubDate": "2026-12-19T05:05:00.000Z",
-    "description": "",
-    "sourceName": "Seeking Alpha: Stock Market Analysis",
-    "category": "الاسهم",
-    "media": {
-      "image": null,
-      "video": null
-    }
-  },
-  {
-    "id": "CBMitgFBVV95cUxNd3lwLXJjLXJDTWxtQTZ2bTd4SkJLUW03d2FQQW5nNlhyOUxNVVNSbEUwLV9VQnNXNlE0V3FWdVRyRGxpVXRwcnp1NlNhckVpeWcwRjRoczk3VzRKMzJoWFpYaUlza0lqTDdERHM2ODl0amN3aENNTnFQcWtDMkUtXzllelI3eEszVnlOSE5QS3N4b1NxaUdKYnV3YjdsajdOaktzNWwzS2lvX2Z1Z0xrR3I0ckpuQQ",
-    "title": "BTC price range on Dec 19, 2026 at 1am EST Crypto Prediction Market - Robinhood",
-    "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNd3lwLXJjLXJDTWxtQTZ2bTd4SkJLUW03d2FQQW5nNlhyOUxNVVNSbEUwLV9VQnNXNlE0V3FWdVRyRGxpVXRwcnp1NlNhckVpeWcwRjRoczk3VzRKMzJoWFpYaUlza0lqTDdERHM2ODl0amN3aENNTnFQcWtDMkUtXzllelI3eEszVnlOSE5QS3N4b1NxaUdKYnV3YjdsajdOaktzNWwzS2lvX2Z1Z0xrR3I0ckpuQQ?oc=5",
-    "pubDate": "2026-12-19T05:04:04.000Z",
-    "description": "BTC price range on Dec 19, 2026 at 1am EST Crypto Prediction Market  Robinhood",
-    "sourceName": "\"crypto\" - Google News",
-    "category": "كريبتو",
-    "media": {
-      "image": null,
-      "video": null
-    }
-  },
-  {
-    "id": "https://www.investing.com/news/company-news/grace-meng-reports-alphabet-buys-and-l3harris-stock-sale-93CH-5096228",
-    "title": "Grace Meng reports Alphabet buys and L3Harris stock sale",
-    "link": "https://www.investing.com/news/company-news/grace-meng-reports-alphabet-buys-and-l3harris-stock-sale-93CH-5096228",
-    "pubDate": "2026-12-19T05:03:36.000Z",
-    "description": "",
-    "sourceName": "Investing.com",
-    "category": "الاسهم",
-    "media": {
-      "image": null,
-      "video": null
-    }
-  },
-  {
-    "id": "https://www.investing.com/news/insider-trading-news/guidewire-software-officer-sells-over-276000-in-stock-93CH-5096227",
-    "title": "Guidewire Software officer sells over $276,000 in stock",
-    "link": "https://www.investing.com/news/insider-trading-news/guidewire-software-officer-sells-over-276000-in-stock-93CH-5096227",
-    "pubDate": "2026-12-19T05:01:09.000Z",
-    "description": "",
-    "sourceName": "Investing.com",
-    "category": "الاسهم",
-    "media": {
-      "image": null,
-      "video": null
-    }
-  },
-  {
-    "id": "https://www.investing.com/news/insider-trading-news/farmers--merchants-bancorp-director-buys-30830-in-stock-93CH-5096226",
-    "title": "Farmers & Merchants Bancorp director buys $30,830 in stock",
-    "link": "https://www.investing.com/news/insider-trading-news/farmers--merchants-bancorp-director-buys-30830-in-stock-93CH-5096226",
-    "pubDate": "2026-12-19T05:01:06.000Z",
-    "description": "",
-    "sourceName": "Investing.com",
-    "category": "الاسهم",
-    "media": {
-      "image": null,
-      "video": null
-    }
-  },
-  {
-    "id": "f7cf3827-5dce-4575-892d-7e7de22b889b",
-    "title": "Tidings from ‘A Christmas Carol’ for the IPO market",
-    "link": "https://www.ft.com/content/f7cf3827-5dce-4575-892d-7e7de22b889b",
-    "pubDate": "2026-12-19T05:00:41.000Z",
-    "description": "The two core objectives of a flotation — providing liquidity and broadening ownership — are increasingly detached",
-    "sourceName": "Financial Times: Markets",
-    "category": "الاسهم",
-    "media": {
-      "image": null,
-      "video": null
-    }
-  },
-  {
-    "id": "de3084d4-381c-4006-a98a-11d2fc3fd1ea",
-    "title": "Car finance fiasco gives banks an unwanted Christmas gift",
-    "link": "https://www.ft.com/content/de3084d4-381c-4006-a98a-11d2fc3fd1ea?syn-25a6b1a6=1",
-    "pubDate": "2026-12-19T05:00:40.000Z",
-    "description": "The nuanced problems with motor finance were ill-suited to a one-size-fits-all solution",
-    "sourceName": "Financial Times: Markets",
-    "category": "الاسهم",
-    "media": {
-      "image": null,
-      "video": null
-    }
-  },
-  {
-    "id": "238a4ffc-f479-4e30-ad72-9981c53b6369",
-    "title": "Anthropic analysts take many paths to non-enlightenment",
-    "link": "https://www.ft.com/content/238a4ffc-f479-4e30-ad72-9981c53b6369?syn-25a6b1a6=1",
-    "pubDate": "2026-12-19T05:00:30.000Z",
-    "description": "The maker of the Claude chatbot’s value hangs on things no mortal can know",
-    "sourceName": "Financial Times: Markets",
-    "category": "الاسهم",
-    "media": {
-      "image": null,
-      "video": null
-    }
-  },
-  {
-    "id": "https://www.theguardian.com/world/2026/dec/19/europe-russia-relations-knife-edge-spy-agencies-what-next-nato",
-    "title": "Will Russia attack Europe? Spy agencies on what could happen next",
-    "link": "https://www.theguardian.com/world/2026/dec/19/europe-russia-relations-knife-edge-spy-agencies-what-next-nato",
-    "pubDate": "2026-12-19T05:00:28.000Z",
-    "description": "As Russian rhetoric hardens, and its sabotage campaign becomes more brazen, there are fears that Putin will test Nato’s boundaries\nFor the first time since the cold war, the prospect of a broad European conflict with Russia has reached the top of the political agenda, with regular public messaging from western and Russian politicians and intelligence officials about the potential for conflict.\nIn September, the Polish prime minister, Donald Tusk, said Russia was planning to launch imminent missi",
-    "sourceName": "The Guardian World",
-    "category": "الاخبار",
-    "media": {
-      "image": "https://i.guim.co.uk/img/media/491ca3176185cb8b62e761b97c03afda14a9ba3a/485_0_5000_4000/master/5000.jpg?width=140&quality=85&auto=format&fit=max&s=ec2e4fa36ccd2ea7c6296e29c37925a1",
-      "video": null
-    }
-  },
-  {
-    "id": "85a32ded-39cb-4f80-9375-9a19f7bc26a5",
-    "title": "The FT stock picking game reaches a thrilling conclusion ",
-    "link": "https://www.ft.com/content/85a32ded-39cb-4f80-9375-9a19f7bc26a5?syn-25a6b1a6=1",
-    "pubDate": "2026-12-19T05:00:21.000Z",
-    "description": "It was like the hare and the tortoise — if the hare won",
-    "sourceName": "Financial Times: Markets",
-    "category": "الاسهم",
-    "media": {
-      "image": null,
-      "video": null
-    }
-  },
-  {
-    "id": "4975292",
-    "title": "Politics And The Markets 12/19/26",
-    "link": "https://seekingalpha.com/article/4975292-politics-and-the-markets-121926?source=feed_all_articles",
-    "pubDate": "2026-12-19T05:00:00.000Z",
-    "description": "",
-    "sourceName": "Seeking Alpha: Stock Market Analysis",
-    "category": "الاسهم",
-    "media": {
-      "image": null,
-      "video": null
-    }
-  },
-  {
-    "id": "4979142",
-    "title": "BRT Apartments' Leverage Is A Problem As Market Conditions Weaken (Downgrade)",
-    "link": "https://seekingalpha.com/article/4979142-brt-apartments-leverage-is-a-problem-as-market-conditions-weaken-downgrade?source=feed_all_articles",
-    "pubDate": "2026-12-19T04:59:03.000Z",
-    "description": "",
-    "sourceName": "Seeking Alpha: Stock Market Analysis",
-    "category": "الاسهم",
-    "media": {
-      "image": null,
-      "video": null
-    }
-  },
-  {
-    "id": "4979143",
-    "title": "Pullback Has Given Investors Opportunity With UMB Financial",
-    "link": "https://seekingalpha.com/article/4979143-pullback-has-given-investors-opportunity-with-umb-financial?source=feed_all_articles",
-    "pubDate": "2026-12-19T04:58:00.000Z",
-    "description": "",
-    "sourceName": "Seeking Alpha: Stock Market Analysis",
-    "category": "الاسهم",
-    "media": {
-      "image": null,
-      "video": null
-    }
-  },
-  {
-    "id": "https://www.investing.com/news/company-news/kroger-to-hire-former-walmart-executive-as-chief-merchant-officer--wsj-5096216",
-    "title": "Kroger to hire former Walmart executive as chief merchant officer - WSJ",
-    "link": "https://www.investing.com/news/company-news/kroger-to-hire-former-walmart-executive-as-chief-merchant-officer--wsj-5096216",
-    "pubDate": "2026-12-19T04:57:43.000Z",
-    "description": "",
-    "sourceName": "Investing.com",
-    "category": "الاسهم",
-    "media": {
-      "image": null,
-      "video": null
-    }
-  },
-  {
-    "id": "https://www.aljazeera.com/?t=1797647384",
-    "title": "Rubio clears way to deport Somali refugees without permanent residence",
-    "link": "https://www.aljazeera.com/news/2026/12/19/rubio-clears-way-to-deport-somali-refugees-without-permanent-residence?traffic_source=rss",
-    "pubDate": "2026-12-19T04:57:37.000Z",
-    "description": "US State Department deems Somali refugees who lack green cards a potential threat to national security.",
-    "sourceName": "Al Jazeera",
-    "category": "الاخبار",
-    "media": {
-      "image": null,
-      "video": null
-    }
-  },
-  {
-    "id": "https://www.criptonoticias.com/?p=695278",
-    "title": "Tras hallazgos de IA, Bitcoin deja en segundo plano la protección postcuántica",
-    "link": "https://www.criptonoticias.com/tecnologia/ia-matematica-criptografia-bitcoin-computacion-cuantica/",
-    "pubDate": "2026-12-19T04:56:31.000Z",
-    "description": "Desarrolladores de BTC actualizaron su propuesta de firmas y priorizan una curva elíptica mayor a la actual, ante dudas sobre avances en matemática.\nLa nota Tras hallazgos de IA, Bitcoin deja en segundo plano la protección postcuántica se publicó primero en CriptoNoticias - Noticias de Bitcoin, Ethereum y criptomonedas.",
-    "sourceName": "CriptoNoticias – Bitcoin, Blockchain y criptomonedas",
-    "category": "كريبتو",
-    "media": {
-      "image": null,
-      "video": null
-    }
-  },
-  {
-    "id": "4979140",
-    "title": "Knife River: Balancing Growth And Profitability",
-    "link": "https://seekingalpha.com/article/4979140-knife-river-balancing-growth-and-profitability?source=feed_all_articles",
-    "pubDate": "2026-12-19T04:55:17.000Z",
-    "description": "",
-    "sourceName": "Seeking Alpha: Stock Market Analysis",
-    "category": "الاسهم",
-    "media": {
-      "image": null,
-      "video": null
-    }
-  },
-  {
-    "id": "https://www.aljazeera.com/?t=1797650412",
-    "title": "US judge bars use of Guantanamo to hold immigrants awaiting deportation",
-    "link": "https://www.aljazeera.com/news/2026/12/19/us-judge-bars-use-of-guantanamo-to-hold-immigrants-awaiting-deportation?traffic_source=rss",
-    "pubDate": "2026-12-19T04:54:24.000Z",
-    "description": "Federal law does not permit Homeland Security to use overseas sites as immigration detention centres, judge rules.",
-    "sourceName": "Al Jazeera",
-    "category": "الاخبار",
-    "media": {
-      "image": null,
-      "video": null
-    }
-  },
-  {
-    "id": "4979146",
-    "title": "Our 2027 Outlook: Where We See The AI Trade Heading Into 2027",
-    "link": "https://seekingalpha.com/article/4979146-our-2027-outlook-where-we-see-ai-trade-heading-into-2027?source=feed_all_articles",
-    "pubDate": "2026-12-19T04:51:00.000Z",
-    "description": "",
-    "sourceName": "Seeking Alpha: Stock Market Analysis",
-    "category": "الاسهم",
-    "media": {
-      "image": null,
-      "video": null
-    }
-  },
-  {
-    "id": "https://www.bbc.co.uk/news/articles/cknv4v5pg1leo#1",
-    "title": "Fiji extends state of disaster as El Niño fuels severe drought",
-    "link": "https://www.bbc.co.uk/news/articles/cknv4v5pg1leo?at_medium=RSS&at_campaign=rss",
-    "pubDate": "2026-12-19T04:47:47.000Z",
-    "description": "Water supplies are also under threat, with more than 65% of the country's monitored sources at critical levels.",
-    "sourceName": "BBC World",
-    "category": "الاخبار",
-    "media": {
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9e4d/live/5a9eb7f0-fb51-11f1-99a4-bff8334eb232.jpg",
-      "video": null
-    }
-  },
-  {
-    "id": "https://www.bbc.co.uk/news/articles/cknv4v5pg1leo#0",
-    "title": "Fiji extends state of disaster as El Niño fuels severe drought",
-    "link": "https://www.bbc.co.uk/news/articles/cknv4v5pg1leo?at_medium=RSS&at_campaign=rss",
-    "pubDate": "2026-12-19T04:47:47.000Z",
-    "description": "Water supplies are also under threat, with more than 65% of the country's monitored sources at critical levels.",
-    "sourceName": "BBC World",
-    "category": "الاخبار",
-    "media": {
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9e4d/live/5a9eb7f0-fb51-11f1-99a4-bff8334eb232.jpg",
-      "video": null
-    }
-  },
-  {
-    "id": "CBMilwFBVV95cUxNTjRsdUVVek12LUNURWd0QXVFc09qQlQxOHNWY0NYNVdoZW81RlR3MXJrWlpPYi03c0I5UUJ1QXFuaHp5cjNmZDkzdmd0LTN6UG9WNWlRcmJ4N3ZCVjNaX0Nodnl6WDExUWxTcWQwQ1pIaG4wclNzLWU1S3FZZU1uaTNUNy1OcEhVZUdjZGhmdC0yZHV4di1J",
-    "title": "Survey Finds No End-to-End Tests of Blockchain-Neuromorphic Systems - Bioengineer.org",
-    "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNTjRsdUVVek12LUNURWd0QXVFc09qQlQxOHNWY0NYNVdoZW81RlR3MXJrWlpPYi03c0I5UUJ1QXFuaHp5cjNmZDkzdmd0LTN6UG9WNWlRcmJ4N3ZCVjNaX0Nodnl6WDExUWxTcWQwQ1pIaG4wclNzLWU1S3FZZU1uaTNUNy1OcEhVZUdjZGhmdC0yZHV4di1J?oc=5",
-    "pubDate": "2026-12-19T04:44:05.000Z",
-    "description": "Survey Finds No End-to-End Tests of Blockchain-Neuromorphic Systems  Bioengineer.org",
-    "sourceName": "bitcoin OR blockchain OR cryptocurrency - Google News",
-    "category": "كريبتو",
-    "media": {
-      "image": null,
-      "video": null
-    }
-  },
-  {
-    "id": "4979139",
-    "title": "AI Spending, Rising Debt And Other Potential Risks Facing Markets In The Year Ahead",
-    "link": "https://seekingalpha.com/article/4979139-ai-spending-rising-debt-other-potential-risks-facing-markets-year-ahead?source=feed_all_articles",
-    "pubDate": "2026-12-19T04:42:00.000Z",
-    "description": "",
-    "sourceName": "Seeking Alpha: Stock Market Analysis",
-    "category": "الاسهم",
-    "media": {
-      "image": null,
-      "video": null
-    }
-  },
-  {
-    "id": "CBMijgFBVV95cUxQcjRNM2Q2Z1hUUTE2OHB1Y19mVm12c1lGMTFrTkEzSDJlZ0ItMDl3cm5hRl9xSmhmN0NoWmxfcnFQbHEzSWFuc2NxSVdwU1VNVklPYVJQbjdaVlplZEFwXzB3VjlRWnFsc3JVX3RReTlQNlBOUmNjNFUwLUp2clZEaUdCWG1aLUY3WXRDZVFn",
-    "title": "Bitcoin Unrealized Losses Hit $400 Billion, Double 2022 Peak - 조선일보",
-    "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQcjRNM2Q2Z1hUUTE2OHB1Y19mVm12c1lGMTFrTkEzSDJlZ0ItMDl3cm5hRl9xSmhmN0NoWmxfcnFQbHEzSWFuc2NxSVdwU1VNVklPYVJQbjdaVlplZEFwXzB3VjlRWnFsc3JVX3RReTlQNlBOUmNjNFUwLUp2clZEaUdCWG1aLUY3WXRDZVFn?oc=5",
-    "pubDate": "2026-12-19T04:40:01.000Z",
-    "description": "Bitcoin Unrealized Losses Hit $400 Billion, Double 2022 Peak  조선일보",
-    "sourceName": "bitcoin OR blockchain OR cryptocurrency - Google News",
-    "category": "كريبتو",
-    "media": {
-      "image": null,
-      "video": null
-    }
-  },
-  {
-    "id": "CBMi3gFBVV95cUxPc09HUnhUMDZWX28tQkdVeWFjbWRiN1pRaUx5ckxPNHQ4aVhySVkwTmhtN0h6OTgwRkRmTk00dmZnMDBta3B2d2VzcnFXRFI4UnJVajU4MS1iNFFnejE2N01DeEVwXzNhSW9IQXNtLXduWThFUUhuaXRGRS1INGQ0MFJWVUh1U0liS1NaeGs2V0E1Yk5EVk1OdUhQZ08zQUNqRmZVOFIycXZDNXZMQ2JnMHdWWFp6N3JfVWpfVlZGdjlFNm1hZ000cnYyRGQxcmRxV29XRjhtalZDVEJtREE",
-    "title": "Bitcoin Up Review Features, Trading Claims, Risks, and Honest Verdict - The Arab Tribune",
-    "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPc09HUnhUMDZWX28tQkdVeWFjbWRiN1pRaUx5ckxPNHQ4aVhySVkwTmhtN0h6OTgwRkRmTk00dmZnMDBta3B2d2VzcnFXRFI4UnJVajU4MS1iNFFnejE2N01DeEVwXzNhSW9IQXNtLXduWThFUUhuaXRGRS1INGQ0MFJWVUh1U0liS1NaeGs2V0E1Yk5EVk1OdUhQZ08zQUNqRmZVOFIycXZDNXZMQ2JnMHdWWFp6N3JfVWpfVlZGdjlFNm1hZ000cnYyRGQxcmRxV29XRjhtalZDVEJtREE?oc=5",
-    "pubDate": "2026-12-19T04:38:56.000Z",
-    "description": "Bitcoin Up Review Features, Trading Claims, Risks, and Honest Verdict  The Arab Tribune",
-    "sourceName": "bitcoin OR blockchain OR cryptocurrency - Google News",
-    "category": "كريبتو",
-    "media": {
-      "image": null,
-      "video": null
-    }
-  },
-  {
-    "id": "4979137",
-    "title": "Dividend Announcements: December 5-11, 2026 (Part 2 Of 2)",
-    "link": "https://seekingalpha.com/article/4979137-dividend-announcements-december-5-11-2026-part-2-of-2?source=feed_all_articles",
-    "pubDate": "2026-12-19T04:37:17.000Z",
-    "description": "",
-    "sourceName": "Seeking Alpha: Stock Market Analysis",
-    "category": "الاسهم",
-    "media": {
-      "image": null,
-      "video": null
-    }
-  },
-  {
-    "id": "CBMi1wFBVV95cUxNSjUyZGpvUGhfMER5NzYxM2J1b040OUFpM0VLaXZObzVVMGI0bl9NaUJWd3lxWUxLbDV5Z1VYUUQxU3oySWQzcE1HcVhsVzk4NFVTRGJ0azRoMG9sUXlFdWxPUjJGdHpGS2dlS0l5WW9iUUVZNVpPZEpuUFZRVV9fdFR0ZF9odjk4N2UxLXZNQlBZanlaTnpzZjRDWlRVSE9xY3kxLWptZjJoaldqSC1EclYweVl2RFIxUk90R05wdU1ibXdiRWhPTlU1dHU0QjI1bVBmOUJzNA",
-    "title": "If Your Meme Coins Are Worth $1 Million, Could You Actually Sell Them for $1 Million? - 24/7 Wall St.",
-    "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNSjUyZGpvUGhfMER5NzYxM2J1b040OUFpM0VLaXZObzVVMGI0bl9NaUJWd3lxWUxLbDV5Z1VYUUQxU3oySWQzcE1HcVhsVzk4NFVTRGJ0azRoMG9sUXlFdWxPUjJGdHpGS2dlS0l5WW9iUUVZNVpPZEpuUFZRVV9fdFR0ZF9odjk4N2UxLXZNQlBZanlaTnpzZjRDWlRVSE9xY3kxLWptZjJoaldqSC1EclYweVl2RFIxUk90R05wdU1ibXdiRWhPTlU1dHU0QjI1bVBmOUJzNA?oc=5",
-    "pubDate": "2026-12-19T04:37:00.000Z",
-    "description": "If Your Meme Coins Are Worth $1 Million, Could You Actually Sell Them for $1 Million?  24/7 Wall St.",
-    "sourceName": "cryptocurrency - Google News",
-    "category": "كريبتو",
-    "media": {
-      "image": null,
-      "video": null
-    }
-  },
-  {
-    "id": "4979136",
-    "title": "Dividend Announcements: December 5-11, 2026 (Part 1 Of 2)",
-    "link": "https://seekingalpha.com/article/4979136-dividend-announcements-december-5-11-2026-part-1-of-2?source=feed_all_articles",
-    "pubDate": "2026-12-19T04:34:56.000Z",
-    "description": "",
-    "sourceName": "Seeking Alpha: Stock Market Analysis",
-    "category": "الاسهم",
-    "media": {
-      "image": null,
-      "video": null
-    }
-  },
-  {
-    "id": "CBMiWkFVX3lxTE5uNDhPamVOZkc5YzZYVHgtaTZHdFN5cHFsTFhfSktieUcyNWpPZnFsaktfdEZWTi1WaUtOYXppS29IcXlGOFR5ZEFiVGpIM19lN0lHSU5UWkZfZw",
-    "title": "Top 2 Cryptocurrencies Under $1 To Buy Right Now - Cryptonews.net",
-    "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5uNDhPamVOZkc5YzZYVHgtaTZHdFN5cHFsTFhfSktieUcyNWpPZnFsaktfdEZWTi1WaUtOYXppS29IcXlGOFR5ZEFiVGpIM19lN0lHSU5UWkZfZw?oc=5",
-    "pubDate": "2026-12-19T04:32:51.000Z",
-    "description": "Top 2 Cryptocurrencies Under $1 To Buy Right Now  Cryptonews.net",
-    "sourceName": "\"sui\" - Google News",
-    "category": "كريبتو",
-    "media": {
-      "image": null,
-      "video": null
-    }
-  },
-  {
-    "id": "https://www.investing.com/news/insider-trading-news/authid-director-michael-koehneman-buys-7592-in-stock-93CH-5096207",
-    "title": "authID director Michael Koehneman buys $7,592 in stock",
-    "link": "https://www.investing.com/news/insider-trading-news/authid-director-michael-koehneman-buys-7592-in-stock-93CH-5096207",
-    "pubDate": "2026-12-19T04:31:05.000Z",
-    "description": "",
-    "sourceName": "Investing.com",
-    "category": "الاسهم",
-    "media": {
-      "image": null,
-      "video": null
-    }
-  },
-  {
-    "id": "https://cryptodaily.co.uk/2026/12/xrp-enthusiast-eyes-3-to-10-this-bull-season-and-talks-of-billionaires",
-    "title": "XRP Enthusiast Eyes $3 to $10 This Bull Season and Talks of Billionaires",
-    "link": "https://cryptodaily.co.uk/2026/12/xrp-enthusiast-eyes-3-to-10-this-bull-season-and-talks-of-billionaires",
-    "pubDate": "2026-12-19T04:30:17.000Z",
-    "description": "An XRP enthusiast called CORE set a $3 to $10 target this bull season. XRP trades near $0.79, and resistance at $0.88 is the first test for buyers.",
-    "sourceName": "Crypto Daily",
-    "category": "كريبتو",
-    "media": {
-      "image": "https://images.cryptodaily.co.uk/space/posts/images/2026/12/35263cc1cef484dfce7b150c4cae15fe9777ea96bc25490c544d6b98a9dbad53.webp",
-      "video": null
-    }
-  },
-  {
-    "id": "https://news.bitcoin.com/?p=879457",
-    "title": "IRS Eases Withholding on Crypto Staking Rewards for Foreign Investors",
-    "link": "https://news.bitcoin.com/regulation-and-legal/irs-eases-withholding-on-crypto-staking-rewards-for-foreign-investors/",
-    "pubDate": "2026-12-19T04:30:00.000Z",
-    "description": "Crypto exchanges and other firms that pay qualifying staking rewards to foreign investors can skip the standard 30% U.S. withholding. The IRS also lets eligible recipients treat the rewards as foreign-source income for specified tax purposes.",
-    "sourceName": "Bitcoin News",
-    "category": "كريبتو",
-    "media": {
-      "image": "https://static.news.bitcoin.com/IRS.webp",
-      "video": null
-    }
-  },
-  {
-    "id": "https://cryptoinsider.media/?p=3982",
-    "title": "The history of the Ethereum Merge and the transition to Proof of Stake",
-    "link": "https://cryptoinsider.media/the-history-of-the-ethereum-merge-and-the-transition-to-proof-of-stake/",
-    "pubDate": "2026-12-19T04:29:57.000Z",
-    "description": "The history of the Ethereum Merge and the transition to Proof of Stake involves a systematic study of human motives and evidence. Researchers use primary and secondary sources to build narratives through various interpretive frameworks like positivism or Marxism.\nThe post The history of the Ethereum Merge and the transition to Proof of Stake appeared first on Daily Crypto News.",
-    "sourceName": "Crypto Insider – Bitcoin and Blockchain News",
-    "category": "كريبتو",
-    "media": {
-      "image": null,
-      "video": null
-    }
-  },
-  {
-    "id": "CBMi2AFBVV95cUxQb20zVVJqNldkcHRJZm5jS0dzNldyOGU1Z3VZMHBCRlNDcE9WdUtIS0pwLW5uYnNteW5DendJSXBLaDgyeGlCMDZfS2Y5RXhtdkpTcUNDQkFoN3RWaTJSc0VORFM4cjF4SktySUt6OGROcUxPYnJLWVhPVWFHSzNENnpDUHNNT0t0RUJtRTBpSVVDU3F4bDBhbW5VMEE2Uk1HRl9majQxNkhGTl9BaUY0WHF1U0ZXZGZ2UmdIVzE0ZHl6MkZ1aFRXblpqQ25TNDRVR1JQOEhicHI",
-    "title": "5 Best Crypto Casinos 2026: Top Bitcoin Casinos with Best Fast Payout & No KYC Casinos Ranked By Experts - Houston Press",
-    "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQb20zVVJqNldkcHRJZm5jS0dzNldyOGU1Z3VZMHBCRlNDcE9WdUtIS0pwLW5uYnNteW5DendJSXBLaDgyeGlCMDZfS2Y5RXhtdkpTcUNDQkFoN3RWaTJSc0VORFM4cjF4SktySUt6OGROcUxPYnJLWVhPVWFHSzNENnpDUHNNT0t0RUJtRTBpSVVDU3F4bDBhbW5VMEE2Uk1HRl9majQxNkhGTl9BaUY0WHF1U0ZXZGZ2UmdIVzE0ZHl6MkZ1aFRXblpqQ25TNDRVR1JQOEhicHI?oc=5",
-    "pubDate": "2026-12-19T04:29:43.000Z",
-    "description": "5 Best Crypto Casinos 2026: Top Bitcoin Casinos with Best Fast Payout & No KYC Casinos Ranked By Experts  Houston Press",
-    "sourceName": "\"crypto\" - Google News",
-    "category": "كريبتو",
-    "media": {
-      "image": null,
-      "video": null
-    }
-  },
-  {
-    "id": "108575072",
-    "title": "U.S. soldier convicted of wire fraud in Polymarket bets case over Maduro raid",
-    "link": "https://www.cnbc.com/2026/12/18/polymarket-maduro-raid-gannon-van-dyke-wire-fraud-verdict.html",
-    "pubDate": "2026-12-19T04:28:46.000Z",
-    "description": "Gannon Ken Van Dyke was acquitted of four other charges related to trades he was accused of placing.",
-    "sourceName": "CNBC - الأسواق",
-    "category": "الاسهم",
-    "media": {
-      "image": null,
-      "video": null
-    }
-  },
-  {
-    "id": "4979133",
-    "title": "Anheuser-Busch Is A Sell, Earnings Are Weaker Than They First Seem",
-    "link": "https://seekingalpha.com/article/4979133-anheuser-busch-is-a-sell-earnings-are-weaker-than-they-first-seem?source=feed_all_articles",
-    "pubDate": "2026-12-19T04:28:13.000Z",
-    "description": "",
-    "sourceName": "Seeking Alpha: Stock Market Analysis",
-    "category": "الاسهم",
-    "media": {
-      "image": null,
-      "video": null
-    }
-  },
-  {
-    "id": "https://www.bbc.com/arabic/articles/cm8949774172o#0",
-    "title": "تحليل: انهيار مفاجئ في ولاء الجمهوريين لترامب داخل الكونغرس",
-    "link": "https://www.bbc.com/arabic/articles/cm8949774172o?at_medium=RSS&at_campaign=rss",
-    "pubDate": "2026-12-19T04:26:29.000Z",
-    "description": "بعد عامين من الولاء، انهار تماسك الجمهوريين خلف الرئيس دونالد ترامب بعد تصويت الكونغرس لإسقاط \"النقض الرئاسي\" بشأن ملفات إبستين، ما ينذر بمواجهة صعبة مع تولي الديمقراطيين السيطرة قريباً",
-    "sourceName": "BBC عربي",
-    "category": "الاخبار",
-    "media": {
-      "image": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/e299/live/1f44b540-fa45-11f1-9e1b-4d8e13ed65dd.jpg",
-      "video": null
-    }
-  },
-  {
-    "id": "4979145",
-    "title": "Franklin Equity Income SMA Composite Q3 2026 Commentary",
-    "link": "https://seekingalpha.com/article/4979145-franklin-equity-income-sma-composite-q3-2026-commentary?source=feed_all_articles",
-    "pubDate": "2026-12-19T04:25:00.000Z",
-    "description": "",
-    "sourceName": "Seeking Alpha: Stock Market Analysis",
-    "category": "الاسهم",
-    "media": {
-      "image": null,
-      "video": null
-    }
-  },
-  {
-    "id": "4979131",
-    "title": "Sportradar Sold A Business, The Leagues Still Set The Price",
-    "link": "https://seekingalpha.com/article/4979131-sportradar-sold-a-business-the-leagues-still-set-the-price?source=feed_all_articles",
-    "pubDate": "2026-12-19T04:21:45.000Z",
-    "description": "",
-    "sourceName": "Seeking Alpha: Stock Market Analysis",
-    "category": "الاسهم",
-    "media": {
-      "image": null,
-      "video": null
-    }
-  },
-  {
-    "id": "https://www.investing.com/news/company-news/anthropic-tightens-claude-safeguards-to-curb-rapid-ai-development-5096199",
-    "title": "Anthropic tightens Claude safeguards to curb rapid AI development",
-    "link": "https://www.investing.com/news/company-news/anthropic-tightens-claude-safeguards-to-curb-rapid-ai-development-5096199",
-    "pubDate": "2026-12-19T04:20:08.000Z",
-    "description": "",
-    "sourceName": "Investing.com",
-    "category": "الاسهم",
-    "media": {
-      "image": null,
-      "video": null
-    }
-  },
-  {
-    "id": "CBMiWEFVX3lxTE80NkQ3dkxWNF9vYl95S3htWDVna09WemU0WDlPY25hNklUNk1ZcW1YdjYyRHRWd3dqTG9kUEFxTFpTR1J2eHkyRjhWZVNIVnM3MmRtTEVVRDI",
-    "title": "US Opens 401(k) Retirement Plans to Crypto: How Much Money Could Flow Into Bitcoin? - Cryptonews.net",
-    "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE80NkQ3dkxWNF9vYl95S3htWDVna09WemU0WDlPY25hNklUNk1ZcW1YdjYyRHRWd3dqTG9kUEFxTFpTR1J2eHkyRjhWZVNIVnM3MmRtTEVVRDI?oc=5",
-    "pubDate": "2026-12-19T04:18:09.000Z",
-    "description": "US Opens 401(k) Retirement Plans to Crypto: How Much Money Could Flow Into Bitcoin?  Cryptonews.net",
-    "sourceName": "\"crypto\" - Google News",
-    "category": "كريبتو",
-    "media": {
-      "image": null,
-      "video": null
-    }
-  },
-  {
-    "id": "CBMioAFBVV95cUxPR2trQ3dfdmJGR3c4cFRfOWNJdVNrNVgyWmc2T016bVBPdTVOdUZkSW9uUXFFT0Y4UXJkaTFTcENfWnlIUWZuYWw1ZUI2czFBUmQ2UXBMcWJRYzM5emV2Z1dRNkJ2TUhEUElQbWhUMmJkVFI5M0I3LWRDaGI1MkpXV0o3alZUay1zVVRNek1CMm5ROUliWFpCRFR2Qk1QLVB5",
-    "title": "New 401(k) rule could put retirement savings into crypto, private equity - cbs19.tv",
-    "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPR2trQ3dfdmJGR3c4cFRfOWNJdVNrNVgyWmc2T016bVBPdTVOdUZkSW9uUXFFT0Y4UXJkaTFTcENfWnlIUWZuYWw1ZUI2czFBUmQ2UXBMcWJRYzM5emV2Z1dRNkJ2TUhEUElQbWhUMmJkVFI5M0I3LWRDaGI1MkpXV0o3alZUay1zVVRNek1CMm5ROUliWFpCRFR2Qk1QLVB5?oc=5",
-    "pubDate": "2026-12-19T04:17:37.000Z",
-    "description": "New 401(k) rule could put retirement savings into crypto, private equity  cbs19.tv",
-    "sourceName": "\"crypto\" - Google News",
-    "category": "كريبتو",
-    "media": {
-      "image": null,
-      "video": null
-    }
-  },
-  {
-    "id": "https://www.investing.com/news/insider-trading-news/ies-holdings-director-buys-444950-in-common-stock-93CH-5096193",
-    "title": "IES Holdings director buys $444,950 in common stock",
-    "link": "https://www.investing.com/news/insider-trading-news/ies-holdings-director-buys-444950-in-common-stock-93CH-5096193",
-    "pubDate": "2026-12-19T04:16:05.000Z",
-    "description": "",
-    "sourceName": "Investing.com",
-    "category": "الاسهم",
     "media": {
       "image": null,
       "video": null
